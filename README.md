@@ -1,6 +1,7 @@
 <div align="center">
 
   # GitHub User Finder
+  ##### TRY THE APP
 
   [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Interactive_App-007bff?style=for-the-badge&logo=github)](https://m0hamed05.github.io/github-user-finder/)
 
