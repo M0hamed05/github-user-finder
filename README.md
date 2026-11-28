@@ -48,6 +48,9 @@ The codebase is strictly modular to enforce separation of concerns:
 * `ui.js`: Handles DOM updates, element rendering, and theme application.
 * `main.js`: The entry point that initializes event listeners and connects the modules.
 
+## Note
+The `learning-rescourses` folder contains personal study notes, exercises, and extra materials.
+
 ## 🚀 How to Run Locally
 
 1. Clone the repository:
