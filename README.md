@@ -49,7 +49,7 @@ The codebase is strictly modular to enforce separation of concerns:
 * `main.js`: The entry point that initializes event listeners and connects the modules.
 
 ## Note
-The `learning-rescourses` folder contains personal study notes, exercises, and extra materials.
+The `learning-resources` folder contains personal study notes, exercises, and extra materials with **Elzero web school** courses.
 
 ## 🚀 How to Run Locally
 
