@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task15_1</title>
+    <style>
+      :root {
+        --mainColor: #ff8c00;
+      }
+      h1 {
+        width: 150px;
+        padding: 10px;
+        margin: 20px auto;
+        text-align: center;
+        background-color: var(--mainColor);
+        color: white;
+        font-size: 25px;
+        font-weight: bold;
+        position: relative;
+      }
+      h1::before {
+        content: "Elzero";
+        width: 150px;
+        padding: 10px;
+        text-align: center;
+        background-color: var(--mainColor);
+        font-size: 25px;
+        font-weight: bold;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: skew(20deg, 10deg);
+        z-index: -1;
+      }
+      h1::after {
+        content: "Elzero";
+        width: 150px;
+        padding: 10px;
+        text-align: center;
+        background-color: var(--mainColor);
+        font-size: 25px;
+        font-weight: bold;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: skew(-20deg, -10deg);
+        z-index: -1;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Elzero</h1>
+  </body>
+</html>

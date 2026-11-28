@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Task6</title>
+  </head>
+  <body>
+    <form method="post" action="test.html">
+      <!-- should be inside form and action for the page to accept the data-->
+      <div>
+        <label>Username</label><br />
+        <input
+          type="text"
+          required
+          placeholder="required feild"
+          name="username"
+        /><br />
+        <hr />
+        <label>Password</label><br />
+        <input type="tel" placeholder="should be 8 characters less" /><br />
+        <hr />
+        <label>Mobile</label><br />
+        <input type="text" placeholder="+20100 (234) 123" /><br />
+        <hr />
+        <label>Email</label><br />
+        <input type="email" required placeholder="required feild" /><br />
+        <hr />
+        <label>Subject</label><br />
+        <input
+          type="text"
+          placeholder="You can write as much as you want"
+        /><br />
+        <hr />
+        <input type="range" value="400" min="100" max="500" />
+        <br />
+        <hr />
+        <input type="hidden" value="ok" />
+        <input type="reset" />
+        <input type="submit" value="Send Data" />
+      </div>
+    </form>
+  </body>
+</html>

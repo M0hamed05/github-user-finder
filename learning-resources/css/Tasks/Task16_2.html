@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task16_2</title>
+    <style>
+      body {
+        margin: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      div {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: transparent;
+        border: dodgerblue 5px solid;
+        border-bottom-color: transparent;
+        position: relative;
+        animation: spin 1s linear 0s infinite normal;
+        animation-play-state: paused;
+      }
+      div::before {
+        content: "";
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background-color: transparent;
+        border: goldenrod 5px solid;
+        border-bottom-color: transparent;
+        position: absolute;
+        top: -10px;
+        left: -10px;
+        animation: spin 0.75s linear 0.5s infinite normal;
+        animation-play-state: paused;
+      }
+      div::after {
+        content: "";
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background-color: transparent;
+        border: black 5px solid;
+        border-bottom-color: transparent;
+        position: absolute;
+        top: -15px;
+        left: -15px;
+        animation: spin 0.5s linear 1s infinite normal;
+        /* you should add this not only the animation-delay */
+        animation-play-state: paused;
+      }
+      div:hover,
+      div:hover::after,
+      div:hover::before {
+        animation-play-state: running;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div></div>
+  </body>
+</html>

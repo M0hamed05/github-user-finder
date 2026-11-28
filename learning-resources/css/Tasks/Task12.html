@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task12</title>
+    <style>
+      body {
+        font-family: "Times New Roman", Times, serif;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      .task-1 {
+        width: 600px;
+        text-align: center;
+        margin: 20px auto;
+        background-color: #eee;
+        padding: 20px;
+        letter-spacing: 3px;
+        border: 5px solid transparent;
+        border-image: linear-gradient(
+            to right,
+            orange 20%,
+            skyblue 20%,
+            skyblue 40%,
+            green 40%,
+            green 60%,
+            red 60%,
+            red 80%,
+            rebeccapurple 80%
+          )
+          1;
+      }
+      .task-1::first-letter {
+        color: red;
+      }
+      /* .task-1::before,
+      .task-1::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        background-image: linear-gradient(
+          to right,
+          orange 20%,
+          skyblue 20%,
+          skyblue 40%,
+          green 40%,
+          green 60%,
+          red 60%,
+          red 80%,
+          rebeccapurple 80%
+        );
+        height: 5px;
+        /* top: 0; can't be used here, becuase after won't appear even after adding bottom and !mportant
+        left: 0;
+      }
+      .task-1::before {
+        top: 0;
+      }
+      .task-1::after {
+        bottom: 0;
+      } */
+
+      form {
+        width: 600px;
+        margin: 20px auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .input-group {
+        position: relative;
+        width: 100%;
+      }
+      input {
+        width: 100%;
+        height: 60px;
+        background-color: #eee;
+        border: none;
+        outline: none;
+        /* this outline that appear when focusing on this */
+        padding: 0 20px;
+        font-size: 20px;
+        box-sizing: border-box;
+
+        caret-color: red;
+      }
+
+      .input-group::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background-image: linear-gradient(to right, #ff3b30 50%, #00a884 50%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="task-1">Elzero</div>
+    <br />
+    <hr />
+    <form>
+      <div class="input-group">
+        <input type="text" value="Elzero" />
+      </div>
+
+      <div class="input-group">
+        <input type="text" value="Two" />
+      </div>
+
+      <div class="input-group">
+        <input type="text" value="Three" />
+      </div>
+    </form>
+  </body>
+</html>

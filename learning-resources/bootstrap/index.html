@@ -1,0 +1,2557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    /> the cdn way -->
+    <!-- bootstrap also support vendor prefixes -->
+
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <!-- link bootstrap 1 after extract bootstrap content in this project folders
+        cdn just add the link
+        npm in terminal in fremworks-->
+    <title>bootstrap</title>
+    <style>
+      /* [class="col"] { */
+      [class^="col"] {
+        /*for any element containes word col important
+        ^ means starts with*/
+        padding: 1rem;
+        background-color: lightskyblue;
+        border: 2px solid white;
+        color: black;
+      }
+      [class^="g-col"] {
+        /*for any element containes word col important
+        ^ means starts with*/
+        padding: 1rem;
+        background-color: lightskyblue;
+        border: 2px solid white;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Bootstrap</h1>
+    <!-- note the font and padding or margin is changed when just adding bootstrap -->
+
+    <div class="container-sm">
+      100% wide of small device until small breakpoint that is 576px, then takes
+      a fixed max-width, the elements not exceeds it, so the elements still in
+      the middle
+    </div>
+    <div class="container-md">100% wide until medium breakpoint</div>
+    <div class="container-lg border">100% wide until large breakpoint</div>
+    <div class="container-xl">100% wide until extra large breakpoint</div>
+    <div class="container-xxl">
+      100% wide until extra extra large breakpoint
+    </div>
+
+    <div class="container-fluid">Takes the full width</div>
+    <!-- note m-auto didn't work , text-center works
+     and usual contianer breakpoint is small like phones = container-sm 
+     also fluid for the elmenets to go left, better to put navbar and footer
+     and used it or section as the main big container-->
+
+    <div class="container text-center">
+      <div class="row">
+        <!-- they are all 12 col and col-number of columns you want  -->
+        <div class="col-6">3 of 3</div>
+        <div class="col">1 of 3</div>
+        <div class="col">2 of 3</div>
+      </div>
+      <!-- <div class="row"> make it at the center better  -->
+      <div class="row justify-content-center">
+        <!-- they are all 12 col and col-number of columns you want
+            it is flex so it works without adding flex keyword  -->
+        <div class="col-auto">depends on the content here</div>
+        <div class="col-2">2 of 2</div>
+      </div>
+      <!-- <div class="ro justify-content-center">
+        <div class="col-md-6 col-lg-3 col-sm-12">1 of 4</div>
+        <div class="col-md-6 col-lg-3 col-sm-12">2 of 4</div>
+        <div class="col-md-6 col-lg-3 col-sm-12">3 of 4</div>
+        <div class="col-md-6 col-lg-3 col-sm-12">4 of 4</div>
+      </div> there is a better way-->
+      <div
+        class="row justify-content-center row-cols-sm-1 row-cols-md-2 row-cols-lg-4"
+      >
+        <div>1 of 4</div>
+        <div>2 of 4</div>
+        <div>3 of 4</div>
+        <div>4 of 4</div>
+        <!-- you have to remove col class word
+         and the upper class means let number of col for wanted screens -->
+      </div>
+      <div class="row">
+        <div class="col-md-8">.col-md-8</div>
+        <!-- usual take width of 12 on mobile becuase it is not mentioned here
+            and md nad large takes 8-->
+        <!-- rule: if lg screens didn't take a width it will take the last width screen even it was mobile screen -->
+        <div class="col-6 col-md-4">.col-6 .col-md-4</div>
+      </div>
+      <!-- Columns start at 50% wide on mobile and bump up to 33.3% wide on desktop -->
+      <div class="row">
+        <div class="col-6 col-md-4">.col-6 .col-md-4</div>
+        <div class="col-6 col-md-4">.col-6 .col-md-4</div>
+        <div class="col-6 col-md-4">.col-6 .col-md-4</div>
+      </div>
+      <!-- Columns are always 50% wide, on mobile and desktop -->
+      <div class="row">
+        <div class="col-6">.col-6</div>
+        <div class="col-6">.col-6</div>
+      </div>
+      <div
+        class="row justify-content-center row-cols-lg-6 row-cols-md-3 row-cols-sm-1"
+      >
+        <!-- row not rows, cols not col-->
+        <div class="col">1</div>
+        <div class="col">2</div>
+        <div class="col">3</div>
+        <div class="col">4</div>
+        <div class="col">5</div>
+        <div class="col">6</div>
+      </div>
+      <!-- <div class="col-4 col-sm-6"> this means that it will start from small screens 4 of 12 columns
+          and sm and more takes 6 of 12 columns -->
+    </div>
+
+    <div class="example-container">
+      <div class="example-row">
+        <div class="example-content-main">Main content</div>
+        <div class="example-content-secondary">Secondary content</div>
+      </div>
+    </div>
+
+    <div class="container text-center">
+      <div class="row" style="height: 200px">
+        <div class="col align-self-start">One of three columns</div>
+        <div class="col align-self-center">One of three columns</div>
+        <div class="col align-self-end">One of three columns</div>
+      </div>
+      <!-- algin items same idea and justfy-contnet horizontal -->
+      <div class="container text-center">
+        <div class="row justify-content-start">
+          <div class="col-4">One of two columns</div>
+          <div class="col-4">One of two columns</div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-4">One of two columns</div>
+          <div class="col-4">One of two columns</div>
+        </div>
+        <div class="row justify-content-end">
+          <div class="col-4">One of two columns</div>
+          <div class="col-4">One of two columns</div>
+        </div>
+        <div class="row justify-content-around">
+          <div class="col-4">One of two columns</div>
+          <div class="col-4">One of two columns</div>
+        </div>
+        <div class="row justify-content-between">
+          <div class="col-4">One of two columns</div>
+          <div class="col-4">One of two columns</div>
+        </div>
+        <div class="row justify-content-evenly">
+          <div class="col-4">One of two columns</div>
+          <div class="col-4">One of two columns</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-6 col-sm-3">.col-6 .col-sm-3</div>
+
+        <!-- Force next columns to break to new line, this like width 100% -->
+        <div class="w-100"></div>
+
+        <div class="col-6 col-sm-3">.col-6 .col-sm-3</div>
+      </div>
+
+      <div class="row row-cols-5">
+        <div class="col order-last">1</div>
+        <div class="col order-3">2</div>
+        <div class="col order-2">3</div>
+        <!-- switcher-->
+        <div class="col">4</div>
+        <div class="col order-first">5</div>
+        <!-- important note it order with number. not apply numbers but apply priority, more number more to be frist -->
+      </div>
+
+      <div class="row">
+        <div class="col offset-4">with offset</div>
+        <!-- offset means take empty space of number of columns -->
+      </div>
+      <div class="row">
+        <div class="col-2 mx-auto">margin</div>
+        <!-- important
+              mt-> margin top
+              mb-> margin bottom
+              ms-> margin start
+              me-> margin end
+              mx-> margin start and end
+              my-> margin top and bottom
+              -->
+      </div>
+    </div>
+
+    <div class="clearfix w-50 mx-auto m-3">
+      <img
+        src="sea.jpg"
+        class="w-25 col-md-6 float-md-end mb-3 ms-md-3"
+        alt="..."
+      />
+
+      <p>
+        A paragraph of placeholder text. We’re using it here to show the use of
+        the clearfix class. We’re adding quite a few meaningless phrases here to
+        demonstrate how the columns interact here with the floated image.
+      </p>
+
+      <p>
+        As you can see the paragraphs gracefully wrap around the floated image.
+        Now imagine how this would look with some actual content in here, rather
+        than just this boring placeholder text that goes on and on, but actually
+        conveys no tangible information at. It simply takes up space and should
+        not really be read.
+      </p>
+
+      <p>
+        And yet, here you are, still persevering in reading this placeholder
+        text, hoping for some more insights, or some hidden easter egg of
+        content. A joke, perhaps. Unfortunately, there’s none of that here.
+      </p>
+    </div>
+
+    <!-- Gutter
+        gx for left and right padding and affect it if there is a space
+        gy for top and right margin not padding important 
+        g comapnies them, but not the are not gap at all <=!!!important note
+        it more better than gap becuase of these notes
+        <div class="row gap-1">
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div> if you have two of these it is normal to be 2 next to each others in large screen
+        but if you add gap gg it will be one in the row becuase gap takes more space making the second elements
+        comes next row <=!!!!!!!!!!!!!!
+        so gx didn't work for that reason i think but add y spaces normally
+        <div class="row g-1"> best 
+         -->
+
+    <div class="container text-center">
+      <div class="row g-1">
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container text-center border border-black border-3">
+      <div class="row gx-0 justify-content-center">
+        <div class="col-4">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-4">
+          <div class="p-3">Custom column padding</div>
+        </div>
+      </div>
+    </div>
+    <!-- these was flexable grid the most used i think
+          and css grid anthor way using grid not flex
+          but the website documentation says
+          Heads up—our CSS Grid system is experimental and opt-in as of v5.1.0!
+           We included it in our documentation’s CSS
+          to demonstrate it for you, but it’s disabled by default.
+           Keep reading to learn how to enable it in your projects. -->
+
+    <!--
+      --
+     -->
+
+    <!-- Approach 
+        Reboot builds upon Normalize, providing many HTML elements with somewhat
+        opinionated styles using only element selectors. Additional styling is done only with classes.
+        For example, we reboot some <table> styles for a simpler baseline and later provide .
+        table, .table-bordered, and more.
+        Here are our guidelines and reasons for choosing what to override in Reboot:
+        Update some browser default values to use rems instead of ems for scalable component spacing.
+        Avoid margin-top. Vertical margins can collapse, yielding unexpected results. More importantly though,
+        a single direction of margin is a simpler mental model.
+        For easier scaling across device sizes, block elements should use rems for margins.
+        Keep declarations of font-related properties to a minimum, using inherit whenever possible. -->
+
+    <!-- Typography -->
+    <p class="h1">h1. Bootstrap heading</p>
+    <p class="h2">h2. Bootstrap heading</p>
+    <p class="h3">h3. Bootstrap heading</p>
+    <p class="h4">h4. Bootstrap heading</p>
+    <p class="h5">h5. Bootstrap heading</p>
+    <p class="h6">h6. Bootstrap heading</p>
+    <!-- like usual h tag, you can use both -->
+
+    <!-- to get some attention -->
+    <h3>
+      Fancy display heading
+      <span class="text-body-secondary">With faded secondary text</span>
+    </h3>
+
+    <h1 class="display-1">Display 1</h1>
+    <h1 class="display-2">Display 2</h1>
+    <h1 class="display-3">Display 3</h1>
+    <h1 class="display-4">Display 4</h1>
+    <h1 class="display-5">Display 5</h1>
+    <h1 class="display-6">Display 6</h1>
+
+    <p class="lead fw-bold">
+      This is a lead paragraph. It stands out from regular paragraphs.
+    </p>
+
+    <p>You can use the mark tag to <mark>highlight</mark> text.</p>
+    <p><del>This line of text is meant to be treated as deleted text.</del></p>
+    <p>
+      <s>This line of text is meant to be treated as no longer accurate.</s>
+    </p>
+    <p>
+      <ins
+        >This line of text is meant to be treated as an addition to the
+        document.</ins
+      >
+    </p>
+    <p><u>This line of text will render as underlined.</u></p>
+    <p>
+      <small>This line of text is meant to be treated as fine print.</small>
+    </p>
+    <p><strong>This line rendered as bold text.</strong></p>
+    <p><em>This line rendered as italicized text.</em></p>
+
+    <p><abbr title="attribute">attr</abbr></p>
+    <p>
+      <abbr title="HyperText Markup Language" class="initialism">HTML</abbr>
+    </p>
+    <blockquote class="blockquote">
+      <p>A well-known quote, contained in a blockquote element.</p>
+    </blockquote>
+
+    <figure>
+      <blockquote class="blockquote">
+        <p>A well-known quote, contained in a blockquote element.</p>
+      </blockquote>
+      <figcaption class="blockquote-footer">
+        <!-- <=!!! -->
+        Someone famous in <cite title="Source Title">Source Title</cite>
+      </figcaption>
+      <!-- important -->
+    </figure>
+
+    <ul class="list-unstyled">
+      <li>This is a list.</li>
+      <li>It appears completely unstyled.</li>
+      <li>Structurally, it’s still a list.</li>
+      <li>However, this style only applies to immediate child elements.</li>
+      <li>
+        Nested lists:
+        <ul>
+          <li>are unaffected by this style</li>
+          <li>will still show a bullet</li>
+          <li>and have appropriate left margin</li>
+        </ul>
+      </li>
+      <li>This may still come in handy in some situations.</li>
+    </ul>
+
+    <ul class="list-inline">
+      <li class="list-inline-item">This is a list item.</li>
+      <li class="list-inline-item">And another one.</li>
+      <li class="list-inline-item">But they’re displayed inline.</li>
+    </ul>
+
+    <img src="sea.jpg" alt="responsive img" class="img-fluid w-100" />
+    <!-- <=!!! -->
+    <img src="sea.jpg" alt="" class="img-thumbnail w-25" />
+    <img src="sea.jpg" alt="" class="rounded float-end w-25" />
+
+    <picture>
+      <source srcset="" type="image/svg+xml" />
+      <img src="sea.jpg" class="img-fluid img-thumbnail" alt="..." /> </picture
+    ><!-- for modern photos formats <=!!!-->
+
+    <table
+      class="table table-responsive-sm table-striped-columns table-light table-bordered border-primary border-3 border w-75 mx-auto caption-top"
+    >
+      <caption>
+        List of users
+      </caption>
+      <!-- note to allow border-5 to work you have to add border and you have to add caption-top to be at top 
+       <=!!! -->
+      <thead class="table-primary">
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">First</th>
+          <th scope="col">Last</th>
+          <th scope="col">Handle</th>
+        </tr>
+        <!-- scope means that it will be col under it, also can be removed, 
+         but could be placed in big projects <=!!! -->
+      </thead>
+      <tbody class="table-group-divider">
+        <tr>
+          <th scope="row">1</th>
+          <td class="table-active">Mark</td>
+          <!-- might be used<=!!! -->
+          <td>Otto</td>
+          <td>@mdo</td>
+        </tr>
+        <tr>
+          <th scope="row">2</th>
+          <td>Jacob</td>
+          <td>Thornton</td>
+          <td>@fat</td>
+        </tr>
+        <tr>
+          <th scope="row">3</th>
+          <td>John</td>
+          <td>Doe</td>
+          <td>@social</td>
+        </tr>
+      </tbody>
+    </table>
+    <!-- note there are many table styles mention in doc can be made when need and table can be sm or md
+     and can be nesting, can be responsive<=!!! -->
+
+    <figure class="text-center">
+      <img src="sea.jpg" alt="" class="figure-img img-fluid rounded w-25" />
+      <figcaption class="figure-caption">
+        A caption for the above image.
+      </figcaption>
+    </figure>
+
+    <!-- Components -->
+    <div class="accordion w-75 mx-auto" id="accordionExample">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button bg-white shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseOne"
+            aria-expanded="true"
+            aria-controls="collapseOne"
+          >
+            Accordion Item #1
+          </button>
+        </h2>
+        <div
+          id="collapseOne"
+          class="accordion-collapse collapse show"
+          data-bs-parent="#accordionExample"
+        >
+          <div class="accordion-body">
+            <strong>This is the first item’s accordion body.</strong> It is
+            shown by default, until the collapse plugin adds the appropriate
+            classes that we use to style each element. These classes control the
+            overall appearance, as well as the showing and hiding via CSS
+            transitions. You can modify any of this with custom CSS or
+            overriding our default variables. It’s also worth noting that just
+            about any HTML can go within the <code>.accordion-body</code>,
+            though the transition does limit overflow.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseTwo"
+            aria-expanded="false"
+            aria-controls="collapseTwo"
+          >
+            Accordion Item #2
+          </button>
+        </h2>
+        <div
+          id="collapseTwo"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionExample"
+        >
+          <div class="accordion-body">
+            <strong>This is the second item’s accordion body.</strong> It is
+            hidden by default, until the collapse plugin adds the appropriate
+            classes that we use to style each element. These classes control the
+            overall appearance, as well as the showing and hiding via CSS
+            transitions. You can modify any of this with custom CSS or
+            overriding our default variables. It’s also worth noting that just
+            about any HTML can go within the <code>.accordion-body</code>,
+            though the transition does limit overflow.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button
+            class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseThree"
+            aria-expanded="false"
+            aria-controls="collapseThree"
+          >
+            Accordion Item #3
+          </button>
+        </h2>
+        <div
+          id="collapseThree"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionExample"
+        >
+          <div class="accordion-body">
+            <strong>This is the third item’s accordion body.</strong> It is
+            hidden by default, until the collapse plugin adds the appropriate
+            classes that we use to style each element. These classes control the
+            overall appearance, as well as the showing and hiding via CSS
+            transitions. You can modify any of this with custom CSS or
+            overriding our default variables. It’s also worth noting that just
+            about any HTML can go within the <code>.accordion-body</code>,
+            though the transition does limit overflow.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert alert-danger w-75 mx-auto my-2">
+      A simple danger alert—check it out!
+    </div>
+    <div class="alert alert-primary" role="alert">
+      A simple primary alert—check it out!
+    </div>
+    <div class="alert alert-secondary" role="alert">
+      A simple secondary alert—check it out!
+    </div>
+    <div class="alert alert-success" role="alert">
+      A simple success alert—check it out!
+    </div>
+    <div class="alert alert-danger" role="alert">
+      A simple danger alert—check it out!
+    </div>
+    <div class="alert alert-warning" role="alert">
+      A simple warning alert—check it out!
+    </div>
+    <div class="alert alert-info" role="alert">
+      A simple info alert—check it out!
+    </div>
+    <div class="alert alert-light" role="alert">
+      A simple light alert—check it out!
+    </div>
+    <div class="alert alert-dark" role="alert">
+      A simple dark alert—check it out!
+    </div>
+
+    <div class="alert alert-primary" role="alert">
+      A simple primary alert with
+      <a href="#" class="alert-link">an example link</a>. Give it a click if you
+      like.
+    </div>
+
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+      <symbol id="check-circle-fill" viewBox="0 0 16 16">
+        <path
+          d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"
+        />
+      </symbol>
+      <symbol id="info-fill" viewBox="0 0 16 16">
+        <path
+          d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"
+        />
+      </symbol>
+      <symbol id="exclamation-triangle-fill" viewBox="0 0 16 16">
+        <path
+          d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5zm.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"
+        />
+      </symbol>
+    </svg>
+
+    <div class="alert alert-primary d-flex align-items-center" role="alert">
+      <svg class="bi flex-shrink-0 me-2" role="img" aria-label="Info:">
+        <use xlink:href="#info-fill" />
+      </svg>
+      <div>An example alert with an icon</div>
+    </div>
+    <div class="alert alert-success d-flex align-items-center" role="alert">
+      <svg class="bi flex-shrink-0 me-2" role="img" aria-label="Success:">
+        <use xlink:href="#check-circle-fill" />
+      </svg>
+      <div>An example success alert with an icon</div>
+    </div>
+    <div class="alert alert-warning d-flex align-items-center" role="alert">
+      <svg class="bi flex-shrink-0 me-2" role="img" aria-label="Warning:">
+        <use xlink:href="#exclamation-triangle-fill" />
+      </svg>
+      <div>An example warning alert with an icon</div>
+    </div>
+    <div class="alert alert-danger d-flex align-items-center" role="alert">
+      <svg class="bi flex-shrink-0 me-2" role="img" aria-label="Danger:">
+        <use xlink:href="#exclamation-triangle-fill" />
+      </svg>
+      <div>An example danger alert with an icon</div>
+    </div>
+
+    <h3>Example heading <span class="badge text-bg-primary">New</span></h3>
+    <button type="button" class="btn btn-primary">
+      Notifications <span class="badge text-bg-secondary">4</span>
+    </button>
+
+    <button type="button" class="btn btn-primary position-relative">
+      Inbox
+      <span
+        class="badge bg-danger rounded-5 top-0 start-100 position-absolute translate-middle"
+        >99+</span
+      >
+      <span class="visually-hidden">unread messages</span>
+    </button>
+    <br />
+    <div class="container text-center my-2">
+      <span class="badge text-bg-primary">Primary</span>
+      <span class="badge text-bg-secondary">Secondary</span>
+      <span class="badge text-bg-success">Success</span>
+      <span class="badge text-bg-danger">Danger</span>
+      <span class="badge text-bg-warning">Warning</span>
+      <span class="badge text-bg-info">Info</span>
+      <span class="badge text-bg-light">Light</span>
+      <span class="badge text-bg-dark">Dark</span>
+    </div>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item active" aria-current="page">Home</li>
+      </ol>
+    </nav>
+
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Library</li>
+      </ol>
+    </nav>
+
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="#">Home</a></li>
+        <li class="breadcrumb-item"><a href="#">Library</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Data</li>
+        <!-- no big difference in style when active or disabled
+             and you can remove the word disabled, the style stills the same
+             also note, it still works and note functionally disabled<=!!! -->
+      </ol>
+    </nav>
+    <!-- aria label here for accessible labels <=important -->
+
+    <button type="button" class="btn">Base class</button>
+
+    <button type="button" class="btn btn-primary btn-lg">Primary</button>
+    <button type="button" class="btn btn-secondary btn-sm">Secondary</button>
+    <button type="button" class="btn btn-success">Success</button>
+    <button type="button" class="btn btn-danger" disabled>Danger</button>
+    <button type="button" class="btn btn-warning">Warning</button>
+    <button type="button" class="btn btn-info">Info</button>
+    <button type="button" class="btn btn-light">Light</button>
+    <button type="button" class="btn btn-dark">Dark</button>
+
+    <button type="button" class="btn btn-link">Link</button>
+
+    <button type="button" class="btn btn-outline-primary">Primary</button>
+    <button type="button" class="btn btn-outline-secondary">Secondary</button>
+    <button type="button" class="btn btn-outline-success">Success</button>
+    <button type="button" class="btn btn-outline-danger">Danger</button>
+    <button type="button" class="btn btn-outline-warning">Warning</button>
+    <button type="button" class="btn btn-outline-info">Info</button>
+    <button type="button" class="btn btn-outline-light">Light</button>
+    <button type="button" class="btn btn-outline-dark">Dark</button>
+
+    <button
+      type="button"
+      class="btn btn-primary"
+      style="
+        --bs-btn-padding-y: 0.25rem;
+        --bs-btn-padding-x: 0.5rem;
+        --bs-btn-font-size: 0.75rem;
+      "
+    >
+      Custom button
+    </button>
+
+    <div class="d-grid gap-2 w-75 mx-auto my-2">
+      <button class="btn btn-primary" type="button">Button</button>
+      <button class="btn btn-primary" type="button">Button</button>
+    </div>
+
+    <div class="btn-group" role="group" aria-label="Basic mixed styles example">
+      <button type="button" class="btn btn-danger">Left</button>
+      <button type="button" class="btn btn-warning">Middle</button>
+      <button type="button" class="btn btn-success">Right</button>
+    </div>
+
+    <div
+      class="btn-toolbar"
+      role="toolbar"
+      aria-label="Toolbar with button groups"
+    >
+      <div
+        class="btn-group me-2 btn-group-lg"
+        role="group"
+        aria-label="First group"
+      >
+        <button type="button" class="btn btn-primary">1</button>
+        <button type="button" class="btn btn-primary">2</button>
+        <button type="button" class="btn btn-primary">3</button>
+        <button type="button" class="btn btn-primary">4</button>
+      </div>
+      <div class="btn-group me-2" role="group" aria-label="Second group">
+        <button type="button" class="btn btn-secondary">5</button>
+        <button type="button" class="btn btn-secondary">6</button>
+        <button type="button" class="btn btn-secondary">7</button>
+      </div>
+      <div class="btn-group" role="group" aria-label="Third group">
+        <button type="button" class="btn btn-info">8</button>
+      </div>
+    </div>
+
+    <div
+      class="btn-group"
+      role="group"
+      aria-label="Button group with nested dropdown"
+    >
+      <button type="button" class="btn btn-primary">1</button>
+      <button type="button" class="btn btn-primary">2</button>
+
+      <div class="btn-group" role="group">
+        <button
+          type="button"
+          class="btn btn-primary dropdown-toggle"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          Dropdown
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div
+      class="btn-group-vertical"
+      role="group"
+      aria-label="Vertical button group"
+    >
+      <div class="btn-group" role="group">
+        <button
+          type="button"
+          class="btn btn-primary dropdown-toggle"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          Dropdown
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+        </ul>
+      </div>
+      <button type="button" class="btn btn-primary">Button</button>
+      <button type="button" class="btn btn-primary">Button</button>
+      <div class="btn-group dropstart" role="group">
+        <button
+          type="button"
+          class="btn btn-primary dropdown-toggle"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          Dropdown
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+        </ul>
+      </div>
+      <div class="btn-group dropend" role="group">
+        <button
+          type="button"
+          class="btn btn-primary dropdown-toggle"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          Dropdown
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+        </ul>
+      </div>
+      <div class="btn-group dropup" role="group">
+        <button
+          type="button"
+          class="btn btn-primary dropdown-toggle"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        >
+          Dropdown
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+          <li><a class="dropdown-item" href="#">Dropdown link</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="width: 18rem">
+      <img src="sea.jpg" class="card-img-top" alt="..." />
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">An item</li>
+        <li class="list-group-item">A second item</li>
+        <li class="list-group-item">A third item</li>
+      </ul>
+      <div class="card-body">
+        <a href="#" class="card-link">Card link</a>
+        <a href="#" class="card-link">Another link</a>
+      </div>
+    </div>
+
+    <div class="card w-75 mx-auto my-2">
+      <h5 class="card-header">Featured</h5>
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p class="card-text">
+          With supporting text below as a natural lead-in to additional content.
+        </p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+
+    <div class="card w-75 mx-auto my-2">
+      <div class="card-header">Quote</div>
+      <div class="card-body">
+        <blockquote class="blockquote">
+          A well-known quote, contained in a blockquote element.
+        </blockquote>
+        <figcaption class="blockquote-footer">
+          Someone famous in <cite title="Source Title"> Source Title</cite>
+        </figcaption>
+      </div>
+    </div>
+
+    <div class="card text-center">
+      <div class="card-header">Featured</div>
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p class="card-text">
+          With supporting text below as a natural lead-in to additional content.
+        </p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+      <div class="card-footer text-body-secondary">2 days ago</div>
+    </div>
+    <!-- 
+    +-------------------------------------------------------------+
+|  .card                                                      |
+|                                                             |
+|  +-------------------------------------------------------+  |
+|  |  .card-header                                         |  |
+|  |  [ Featured / Category Name ]                         |  |
+|  +-------------------------------------------------------+  |
+|                                                             |
+|  +-------------------------------------------------------+  |
+|  |  .card-body                                           |  |
+|  |                                                       |  |
+|  |  [ .card-title ]       -- (Heading / Bold Text)       |  |
+|  |  [ .card-subtitle ]    -- (Muted / Secondary Text)    |  |
+|  |                                                       |  |
+|  |  [ .card-text ]        -- (Main Body Paragraph)       |  |
+|  |                            Description text lines     |  |
+|  |                                                       |  |
+|  |  [ .card-link ] [ .card-link ]  -- (Inline Links)     |  |
+|  |  [ .btn .btn-primary ]          -- (Action Button)    |  |
+|  |                                                       |  |
+|  +-------------------------------------------------------+  |
+|                                                             |
+|  +-------------------------------------------------------+  |
+|  |  .card-footer                                         |  |
+|  |  [ 2 days ago / Metadata ]                            |  |
+|  +-------------------------------------------------------+  |
+|                                                             |
++-------------------------------------------------------------+
+    -->
+
+    <div class="card text-bg-primary mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Primary card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+    <div class="card text-bg-secondary mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Secondary card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+    <div class="card text-bg-success mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Success card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+    <div class="card text-bg-danger mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Danger card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+    <div class="card text-bg-warning mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Warning card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+    <div class="card text-bg-info mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Info card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+    <div class="card text-bg-light mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Light card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+    <div class="card text-bg-dark mb-3" style="max-width: 18rem">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Dark card title</h5>
+        <p class="card-text">
+          Some quick example text to build on the card title and make up the
+          bulk of the card’s content.
+        </p>
+      </div>
+    </div>
+
+    <div class="card text-center w-50 mx-auto">
+      <div class="card-header">
+        <ul class="nav nav-tabs card-header-tabs">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="true" href="#">Active</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+      </div>
+      <div class="card-body">
+        <h5 class="card-title">Special title treatment</h5>
+        <p class="card-text">
+          With supporting text below as a natural lead-in to additional content.
+        </p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+
+    <div class="card-group w-75 mx-auto">
+      <!-- note customize this card-group are not easy
+       you can customize them inside a row easier -->
+      <div class="card">
+        <img src="sea.jpg" class="card-img" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            This is a wider card with supporting text below as a natural lead-in
+            to additional content. This content is a little bit longer.
+          </p>
+        </div>
+        <div class="card-footer">
+          <small class="text-body-secondary">Last updated 3 mins ago</small>
+        </div>
+      </div>
+      <div class="card">
+        <img src="sea.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            This card has supporting text below as a natural lead-in to
+            additional content.
+          </p>
+        </div>
+        <div class="card-footer">
+          <small class="text-body-secondary">Last updated 3 mins ago</small>
+        </div>
+      </div>
+      <div class="card">
+        <img src="sea.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            This is a wider card with supporting text below as a natural lead-in
+            to additional content. This card has even longer content than the
+            first to show that equal height action.
+          </p>
+        </div>
+        <div class="card-footer">
+          <small class="text-body-secondary">Last updated 3 mins ago</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="overflow-auto w-25">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Numquam pariatur
+      qui ad, quam voluptates distinctio repellat error sint similique illo
+      dolorum perferendis exercitationem porro dicta odio totam ratione minus
+      eveniet?
+    </div>
+    <div class="overflow-hidden w-25">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto quod
+      perspiciatis ducimus quia inventore, numquam ex! Adipisci, dicta officia
+      cum ea accusamus, ad vitae sed fuga aperiam nesciunt dolore id.
+    </div>
+    <div class="overflow-visible w-25">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel pariatur
+      error est consequatur voluptas dolor facilis temporibus. Rerum praesentium
+      quo, quaerat dignissimos at corporis officiis repellat corrupti suscipit
+      consectetur omnis.
+    </div>
+    <div class="overflow-scroll w-25">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Alias incidunt
+      ad, reiciendis inventore beatae quia distinctio dolore laboriosam
+      reprehenderit laudantium rem quasi, recusandae deserunt nam, voluptatum
+      voluptates hic dolor delectus.
+    </div>
+
+    <div class="position-relative">
+      <div class="position-absolute top-0 start-0">s</div>
+      <div class="position-absolute top-0 end-0"></div>
+      <div class="position-absolute top-50 start-50"></div>
+      <div class="position-absolute bottom-50 end-50"></div>
+      <div class="position-absolute bottom-0 start-0"></div>
+      <div class="position-absolute bottom-0 end-0"></div>
+    </div>
+    <div class="position-relative">
+      <div class="position-absolute top-0 start-0 translate-middle"></div>
+      <div class="position-absolute top-0 start-50 translate-middle"></div>
+      <div class="position-absolute top-0 start-100 translate-middle"></div>
+      <div class="position-absolute top-50 start-0 translate-middle"></div>
+      <div class="position-absolute top-50 start-50 translate-middle"></div>
+      <div class="position-absolute top-50 start-100 translate-middle"></div>
+      <div class="position-absolute top-100 start-0 translate-middle"></div>
+      <div class="position-absolute top-100 start-50 translate-middle"></div>
+      <div class="position-absolute top-100 start-100 translate-middle"></div>
+    </div>
+
+    <div class="position-relative m-4">
+      <div
+        class="progress"
+        role="progressbar"
+        aria-label="Progress"
+        aria-valuenow="50"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        style="height: 1px"
+      >
+        <div class="progress-bar" style="width: 50%"></div>
+      </div>
+      <button
+        type="button"
+        class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill"
+        style="width: 2rem; height: 2rem"
+      >
+        1
+      </button>
+      <button
+        type="button"
+        class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill"
+        style="width: 2rem; height: 2rem"
+      >
+        2
+      </button>
+      <button
+        type="button"
+        class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill"
+        style="width: 2rem; height: 2rem"
+      >
+        3
+      </button>
+    </div>
+
+    <button type="button" class="btn btn-primary position-relative">
+      Mails
+      <span
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill text-bg-secondary"
+        >+99 <span class="visually-hidden">unread messages</span></span
+      >
+    </button>
+
+    <div
+      class="position-relative py-2 px-4 text-bg-secondary border border-secondary rounded-pill"
+    >
+      Marker
+      <svg
+        width="1em"
+        height="1em"
+        viewBox="0 0 16 16"
+        class="position-absolute top-100 start-50 translate-middle mt-1"
+        fill="var(--bs-secondary)"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"
+        />
+      </svg>
+    </div>
+
+    <button type="button" class="btn btn-primary position-relative">
+      Alerts
+      <span
+        class="position-absolute top-0 start-100 translate-middle badge border border-light rounded-circle bg-danger p-2"
+        ><span class="visually-hidden">unread messages</span></span
+      >
+    </button>
+
+    <div class="opacity-100">...</div>
+    <div class="opacity-75">...</div>
+    <div class="opacity-50">...</div>
+    <div class="opacity-25">...</div>
+    <div class="opacity-0">...</div>
+
+    <div class="shadow-none p-3 mb-5 bg-body-tertiary rounded">No shadow</div>
+    <div class="shadow-sm p-3 mb-5 bg-body-tertiary rounded">Small shadow</div>
+    <div class="shadow p-3 mb-5 bg-body-tertiary rounded">Regular shadow</div>
+    <div class="shadow-lg p-3 mb-5 bg-body-tertiary rounded">Larger shadow</div>
+
+    <div class="z-3 position-absolute p-5 rounded-3"><span>z-3</span></div>
+    <div class="z-2 position-absolute p-5 rounded-3"><span>z-2</span></div>
+    <div class="z-1 position-absolute p-5 rounded-3"><span>z-1</span></div>
+    <div class="z-0 position-absolute p-5 rounded-3"><span>z-0</span></div>
+    <div class="z-n1 position-absolute p-5 rounded-3"><span>z-n1</span></div>
+
+    <img
+      src="sea.jpg"
+      class="object-fit-contain border rounded col-2"
+      alt="..."
+    />
+    <img
+      src="sea.jpg"
+      class="object-fit-cover border rounded col-2"
+      alt="..."
+    />
+    <img src="sea.jpg" class="object-fit-fill border rounded col-2" alt="..." />
+    <img
+      src="sea.jpg"
+      class="object-fit-scale border rounded col-2"
+      alt="..."
+    />
+    <img src="sea.jpg" class="object-fit-none border rounded col-2" alt="..." />
+
+    <div class="p-3 mb-2 bg-primary text-white">.bg-primary</div>
+    <div class="p-3 mb-2 bg-primary-subtle text-primary-emphasis">
+      .bg-primary-subtle
+    </div>
+    <div class="p-3 mb-2 bg-secondary text-white">.bg-secondary</div>
+    <div class="p-3 mb-2 bg-secondary-subtle text-secondary-emphasis">
+      .bg-secondary-subtle
+    </div>
+    <div class="p-3 mb-2 bg-success text-white">.bg-success</div>
+    <div class="p-3 mb-2 bg-success-subtle text-success-emphasis">
+      .bg-success-subtle
+    </div>
+    <div class="p-3 mb-2 bg-danger text-white">.bg-danger</div>
+    <div class="p-3 mb-2 bg-danger-subtle text-danger-emphasis">
+      .bg-danger-subtle
+    </div>
+    <div class="p-3 mb-2 bg-warning text-dark">.bg-warning</div>
+    <div class="p-3 mb-2 bg-warning-subtle text-warning-emphasis">
+      .bg-warning-subtle
+    </div>
+    <div class="p-3 mb-2 bg-info text-dark">.bg-info</div>
+    <div class="p-3 mb-2 bg-info-subtle text-info-emphasis">
+      .bg-info-subtle
+    </div>
+    <div class="p-3 mb-2 bg-light text-dark">.bg-light</div>
+    <div class="p-3 mb-2 bg-light-subtle text-light-emphasis">
+      .bg-light-subtle
+    </div>
+    <div class="p-3 mb-2 bg-dark text-white">.bg-dark</div>
+    <div class="p-3 mb-2 bg-dark-subtle text-dark-emphasis">
+      .bg-dark-subtle
+    </div>
+    <div class="p-3 mb-2 bg-body-secondary">.bg-body-secondary</div>
+    <div class="p-3 mb-2 bg-body-tertiary">.bg-body-tertiary</div>
+    <div class="p-3 mb-2 bg-body text-body">.bg-body</div>
+    <div class="p-3 mb-2 bg-black text-white">.bg-black</div>
+    <div class="p-3 mb-2 bg-white text-dark">.bg-white</div>
+    <div class="p-3 mb-2 bg-transparent text-body">.bg-transparent</div>
+
+    <p class="text-decoration-underline">This text has a line underneath it.</p>
+    <p class="text-decoration-line-through">
+      This text has a line going through it.
+    </p>
+    <a href="#" class="text-decoration-none"
+      >This link has its text decoration removed</a
+    >
+    <table style="height: 100px">
+      <tbody>
+        <tr>
+          <td class="align-baseline">baseline</td>
+          <td class="align-top">top</td>
+          <td class="align-middle">middle</td>
+          <td class="align-bottom">bottom</td>
+          <td class="align-text-top">text-top</td>
+          <td class="align-text-bottom">text-bottom</td>
+        </tr>
+      </tbody>
+    </table>
+    <!-- sizing is used and no problem it is h or w 0 or 25,50,75,100 -->
+    <!-- Utilities are css attributes that in css but in bootstrap important in case forget syntax <=!!! -->
+
+    <div id="carouselExampleDark" class="carousel carousel-dark slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner w-50 mx-auto">
+        <div class="carousel-item active" data-bs-interval="10000">
+          <img src="sea.jpg" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>First slide label</h5>
+            <p>Some representative placeholder content for the first slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="sea.jpg" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Second slide label</h5>
+            <p>Some representative placeholder content for the second slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="sea.jpg" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Third slide label</h5>
+            <p>Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleDark"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleDark"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <div data-bs-theme="light">
+      <button type="button" class="btn-close" aria-label="Close"></button>
+      <button
+        type="button"
+        class="btn-close"
+        disabled
+        aria-label="Close"
+      ></button>
+    </div>
+
+    <p>
+      <button
+        class="btn btn-primary"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#collapseWidthExample"
+        aria-expanded="false"
+        aria-controls="collapseWidthExample"
+      >
+        Toggle width collapse
+      </button>
+    </p>
+    <div style="min-height: 120px">
+      <div class="collapse collapse-horizontal" id="collapseWidthExample">
+        <div class="card card-body" style="width: 300px">
+          This is some placeholder content for a horizontal collapse. It’s
+          hidden by default and shown when triggered.
+        </div>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button
+        class="btn btn-secondary dropdown-toggle"
+        type="button"
+        data-bs-toggle="dropdown"
+        aria-expanded="false"
+      >
+        Dropdown
+      </button>
+      <ul class="dropdown-menu">
+        <li><button class="dropdown-item" type="button">Action</button></li>
+        <li>
+          <button class="dropdown-item" type="button">Another action</button>
+        </li>
+        <li>
+          <button class="dropdown-item" type="button">
+            Something else here
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="btn-group">
+      <button
+        class="btn btn-secondary dropdown-toggle"
+        type="button"
+        data-bs-toggle="dropdown"
+        aria-expanded="false"
+      >
+        Dropdown
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+      </ul>
+    </div>
+
+    <div class="btn-group">
+      <button
+        type="button"
+        class="btn btn-secondary dropdown-toggle"
+        data-bs-toggle="dropdown"
+        aria-expanded="false"
+      >
+        Right-aligned menu
+      </button>
+      <ul class="dropdown-menu dropdown-menu-end">
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+      </ul>
+    </div>
+
+    <div class="btn-group">
+      <button
+        type="button"
+        class="btn btn-secondary dropdown-toggle"
+        data-bs-toggle="dropdown"
+        data-bs-display="static"
+        aria-expanded="false"
+      >
+        Left-aligned, right-aligned lg
+      </button>
+      <ul class="dropdown-menu dropdown-menu-lg-end">
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+      </ul>
+    </div>
+
+    <div class="btn-group">
+      <button
+        type="button"
+        class="btn btn-secondary dropdown-toggle"
+        data-bs-toggle="dropdown"
+        data-bs-display="static"
+        aria-expanded="false"
+      >
+        Right-aligned, left-aligned lg
+      </button>
+      <ul class="dropdown-menu dropdown-menu-end dropdown-menu-lg-start">
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+      </ul>
+    </div>
+
+    <div class="btn-group dropstart">
+      <button
+        type="button"
+        class="btn btn-secondary dropdown-toggle"
+        data-bs-toggle="dropdown"
+        aria-expanded="false"
+      >
+        Dropstart
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+      </ul>
+    </div>
+
+    <div class="btn-group dropend">
+      <button
+        type="button"
+        class="btn btn-secondary dropdown-toggle"
+        data-bs-toggle="dropdown"
+        aria-expanded="false"
+      >
+        Dropend
+      </button>
+      <ul class="dropdown-menu">
+        <li></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+      </ul>
+    </div>
+
+    <div class="btn-group dropup">
+      <button
+        type="button"
+        class="btn btn-secondary dropdown-toggle"
+        data-bs-toggle="dropdown"
+        aria-expanded="false"
+      >
+        Dropup
+      </button>
+      <ul class="dropdown-menu">
+        <li class="dropdown-header">Dropdown header</li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li><a class="dropdown-item" href="#">Menu item</a></li>
+        <li class="dropdown-divider">item divider</li>
+        <li class="dropdown-item">after divider</li>
+      </ul>
+    </div>
+
+    <div class="mx-auto my-5 d-flex justify-content-center">
+      <div class="dropdown-menu show col-4 position-static">
+        <!-- you have to put show keyword, to let the form appear
+            and you have to add position-static keyword to allow 
+            the margin or padding bottom works
+            becuase it is default position absolute -->
+        <form class="p-4">
+          <div class="mb-3">
+            <label for="exampleDropdownFormEmail1" class="form-label"
+              >Email address</label
+            >
+            <input
+              type="email"
+              class="form-control"
+              id="exampleDropdownFormEmail1"
+              placeholder="email@example.com"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="exampleDropdownFormPassword1" class="form-label"
+              >Password</label
+            >
+            <input
+              type="password"
+              class="form-control"
+              id="exampleDropdownFormPassword1"
+              placeholder="Password"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <div class="form-check">
+              <input
+                type="checkbox"
+                class="form-check-input"
+                id="dropdownCheck"
+              />
+              <label class="form-check-label" for="dropdownCheck">
+                Remember me
+              </label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Sign in</button>
+        </form>
+        <a class="dropdown-item" href="#">New around here? Sign up</a>
+        <a class="dropdown-item" href="#">Forgot password?</a>
+      </div>
+      <br />
+      <br />
+    </div>
+
+    <div class="list-group">
+      <a
+        href="#"
+        class="list-group-item list-group-item-action active"
+        aria-current="true"
+      >
+        <div class="d-flex w-100 justify-content-between">
+          <h5 class="mb-1">List group item heading</h5>
+          <small>3 days ago</small>
+        </div>
+        <p class="mb-1">Some placeholder content in a paragraph.</p>
+        <small>And some small print.</small>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+          <h5 class="mb-1">List group item heading</h5>
+          <small class="text-body-secondary">3 days ago</small>
+        </div>
+        <p class="mb-1">Some placeholder content in a paragraph.</p>
+        <small class="text-body-secondary">And some muted small print.</small>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+          <h5 class="mb-1">List group item heading</h5>
+          <small class="text-body-secondary">3 days ago</small>
+        </div>
+        <p class="mb-1">Some placeholder content in a paragraph.</p>
+        <small class="text-body-secondary">And some muted small print.</small>
+      </a>
+    </div>
+
+    <ul class="list-group w-50 mx-auto my-4">
+      <li class="list-group-item">
+        <input
+          class="form-check-input me-1"
+          type="checkbox"
+          value=""
+          id="firstCheckbox"
+        />
+        <label class="form-check-label" for="firstCheckbox"
+          >First checkbox</label
+        >
+      </li>
+      <li class="list-group-item">
+        <input
+          class="form-check-input me-1"
+          type="checkbox"
+          value=""
+          id="secondCheckbox"
+        />
+        <label class="form-check-label" for="secondCheckbox"
+          >Second checkbox</label
+        >
+      </li>
+      <li class="list-group-item">
+        <input
+          class="form-check-input me-1"
+          type="checkbox"
+          value=""
+          id="thirdCheckbox"
+        />
+        <label class="form-check-label" for="thirdCheckbox"
+          >Third checkbox</label
+        >
+      </li>
+    </ul>
+
+    <button
+      type="button"
+      class="btn btn-primary"
+      data-bs-toggle="modal"
+      data-bs-target="#exampleModal"
+      data-bs-whatever="@mdo"
+    >
+      Open modal for @mdo
+    </button>
+    <button
+      type="button"
+      class="btn btn-primary"
+      data-bs-toggle="modal"
+      data-bs-target="#exampleModal"
+      data-bs-whatever="@fat"
+    >
+      Open modal for @fat
+    </button>
+    <button
+      type="button"
+      class="btn btn-primary"
+      data-bs-toggle="modal"
+      data-bs-target="#exampleModal"
+      data-bs-whatever="@getbootstrap"
+    >
+      Open modal for @getbootstrap
+    </button>
+
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">New message</h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="recipient-name" class="mx-0 col-form-label"
+                  >Recipient:</label
+                >
+                <input type="text" class="form-control" id="recipient-name" />
+              </div>
+              <div class="mb-3">
+                <label for="message-text" class="mx-0 col-form-label"
+                  >Message:</label
+                >
+                <textarea class="form-control" id="message-text"></textarea>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Send message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-nav-scroll">
+      <!-- this allows navbar to scroll vertically -->
+      <div class="container-fluid">
+        <img
+          src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow@2x.png"
+          alt="Logo"
+          width="50"
+          height="40"
+          class="d-inline-block align-text-top m-1"
+        />
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <!-- this is what appears in small screens -->
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="navbar-collapse collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+            <li><button class="btn btn-primary">Button</button></li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <nav class="navbar bg-body-tertiary">
+      <form class="container-fluid">
+        <div class="input-group">
+          <span class="input-group-text" id="basic-addon1">@</span>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Username"
+            aria-label="Username"
+            aria-describedby="basic-addon1"
+          />
+        </div>
+      </form>
+    </nav>
+
+    <nav class="navbar bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Offcanvas navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li>
+                    <hr class="dropdown-divider" />
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex mt-3" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- i like this navbar <=!!!! -->
+
+    <ul class="nav justify-content-center">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="#">Active</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+      </li>
+    </ul>
+
+    <nav class="nav flex-column">
+      <a class="nav-link active" aria-current="page" href="#">Active</a>
+      <a class="nav-link" href="#">Link</a>
+      <a class="nav-link" href="#">Link</a>
+      <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+    </nav>
+
+    <ul class="nav nav-tabs">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="#">Active</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+      </li>
+    </ul>
+
+    <ul class="nav nav-underline d-flex justify-content-center my-4">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="#">Active</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+      </li>
+    </ul>
+
+    <ul class="nav nav-pills">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="#">Active</a>
+      </li>
+      <li class="nav-item dropdown">
+        <a
+          class="nav-link dropdown-toggle"
+          data-bs-toggle="dropdown"
+          href="#"
+          role="button"
+          aria-expanded="false"
+          >Dropdown</a
+        >
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Action</a></li>
+          <li><a class="dropdown-item" href="#">Another action</a></li>
+          <li><a class="dropdown-item" href="#">Something else here</a></li>
+          <li><hr class="dropdown-divider" /></li>
+          <li><a class="dropdown-item" href="#">Separated link</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+      </li>
+    </ul>
+    <!-- there are too many styles and ways, but they are the same idea  -->
+
+    <div
+      class="offcanvas offcanvas-start show"
+      tabindex="-1"
+      id="offcanvas"
+      aria-labelledby="offcanvasLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasLabel">Offcanvas</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        Content for the offcanvas goes here. You can place just about any
+        Bootstrap component or custom elements here.
+      </div>
+    </div>
+
+    <nav aria-label="Page navigation example">
+      <ul class="pagination">
+        <li class="page-item">
+          <a class="page-link" href="#" aria-label="Previous">
+            <span aria-hidden="true">&laquo;</span>
+          </a>
+        </li>
+        <li class="page-item"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item">
+          <a class="page-link" href="#" aria-label="Next">
+            <span aria-hidden="true">&raquo;</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- placeholder are important for loading -->
+    <div class="row-cols-3 justify-content-center d-flex gap-2">
+      <div class="card">
+        <img src="..." class="card-img-top" alt="..." />
+
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the
+            bulk of the card’s content.
+          </p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" aria-hidden="true">
+        <img src="..." class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title placeholder-glow">
+            <span class="placeholder col-6"></span>
+          </h5>
+          <p class="card-text placeholder-glow">
+            <span class="placeholder col-7"></span>
+            <span class="placeholder col-4"></span>
+            <span class="placeholder col-4"></span>
+            <span class="placeholder col-6"></span>
+            <span class="placeholder col-8"></span>
+          </p>
+          <a
+            class="btn btn-primary disabled placeholder col-6"
+            aria-disabled="true"
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="btn btn-lg btn-danger"
+      data-bs-toggle="popover"
+      data-bs-title="Popover title"
+      data-bs-content="And here’s some amazing content. It’s very engaging. Right?"
+    >
+      Click to toggle popover
+    </button>
+
+    <div
+      class="progress"
+      role="progressbar"
+      aria-label="Basic example"
+      aria-valuenow="0"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <div class="progress-bar" style="width: 0%"></div>
+    </div>
+    <div
+      class="progress"
+      role="progressbar"
+      aria-label="Basic example"
+      aria-valuenow="25"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <div class="progress-bar" style="width: 25%"></div>
+    </div>
+    <div
+      class="progress"
+      role="progressbar"
+      aria-label="Basic example"
+      aria-valuenow="50"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <div class="progress-bar" style="width: 50%"></div>
+    </div>
+    <div
+      class="progress"
+      role="progressbar"
+      aria-label="Basic example"
+      aria-valuenow="75"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <div class="progress-bar" style="width: 75%"></div>
+    </div>
+    <div
+      class="progress"
+      role="progressbar"
+      aria-label="Basic example"
+      aria-valuenow="100"
+      aria-valuemin="0"
+      aria-valuemax="100"
+    >
+      <div class="progress-bar" style="width: 100%"></div>
+    </div>
+
+    <div class="row">
+      <div class="mx-0 col-4">
+        <nav
+          id="navbar-example3"
+          class="h-100 flex-column align-items-stretch pe-4 border-end"
+        >
+          <nav class="nav nav-pills flex-column">
+            <a class="nav-link" href="#item-1">Item 1</a>
+            <nav class="nav nav-pills flex-column">
+              <a class="nav-link ms-3 my-1" href="#item-1-1">Item 1-1</a>
+              <a class="nav-link ms-3 my-1" href="#item-1-2">Item 1-2</a>
+            </nav>
+            <a class="nav-link" href="#item-2">Item 2</a>
+            <a class="nav-link" href="#item-3">Item 3</a>
+            <nav class="nav nav-pills flex-column">
+              <a class="nav-link ms-3 my-1" href="#item-3-1">Item 3-1</a>
+              <a class="nav-link ms-3 my-1" href="#item-3-2">Item 3-2</a>
+            </nav>
+          </nav>
+        </nav>
+      </div>
+
+      <div class="mx-0 col-8">
+        <div
+          data-bs-spy="scroll"
+          data-bs-target="#navbar-example3"
+          data-bs-smooth-scroll="true"
+          class="scrollspy-example-2"
+          tabindex="0"
+        >
+          <div id="item-1">
+            <h4>Item 1</h4>
+            <p>...</p>
+          </div>
+          <div id="item-1-1">
+            <h5>Item 1-1</h5>
+            <p>...</p>
+          </div>
+          <div id="item-1-2">
+            <h5>Item 1-2</h5>
+            <p>...</p>
+          </div>
+          <div id="item-2">
+            <h4>Item 2</h4>
+            <p>...</p>
+          </div>
+          <div id="item-3">
+            <h4>Item 3</h4>
+            <p>...</p>
+          </div>
+          <div id="item-3-1">
+            <h5>Item 3-1</h5>
+            <p>...</p>
+          </div>
+          <div id="item-3-2">
+            <h5>Item 3-2</h5>
+            <p>...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-4">
+        <nav
+          id="navbar-example3"
+          class="h-100 flex-column align-items-stretch pe-4 border-end"
+        >
+          <nav class="nav nav-pills flex-column">
+            <a class="nav-link" href="#item-1">Item 1</a>
+            <nav class="nav nav-pills flex-column">
+              <a class="nav-link ms-3 my-1" href="#item-1-1">Item 1-1</a>
+              <a class="nav-link ms-3 my-1" href="#item-1-2">Item 1-2</a>
+            </nav>
+            <a class="nav-link" href="#item-2">Item 2</a>
+            <a class="nav-link" href="#item-3">Item 3</a>
+            <nav class="nav nav-pills flex-column">
+              <a class="nav-link ms-3 my-1" href="#item-3-1">Item 3-1</a>
+              <a class="nav-link ms-3 my-1" href="#item-3-2">Item 3-2</a>
+            </nav>
+          </nav>
+        </nav>
+      </div>
+
+      <div class="col-8">
+        <div
+          data-bs-spy="scroll"
+          data-bs-target="#navbar-example3"
+          data-bs-smooth-scroll="true"
+          class="scrollspy-example-2"
+          tabindex="0"
+        >
+          <div id="item-1">
+            <h4>Item 1</h4>
+            <p>...</p>
+          </div>
+          <div id="item-1-1">
+            <h5>Item 1-1</h5>
+            <p>...</p>
+          </div>
+          <div id="item-1-2">
+            <h5>Item 1-2</h5>
+            <p>...</p>
+          </div>
+          <div id="item-2">
+            <h4>Item 2</h4>
+            <p>...</p>
+          </div>
+          <div id="item-3">
+            <h4>Item 3</h4>
+            <p>...</p>
+          </div>
+          <div id="item-3-1">
+            <h5>Item 3-1</h5>
+            <p>...</p>
+          </div>
+          <div id="item-3-2">
+            <h5>Item 3-2</h5>
+            <p>...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="spinner-border text-primary" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-secondary" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-success" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-danger" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-warning" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-info" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-light" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <div class="spinner-border text-dark" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+
+    <div
+      class="toast show position-fixed bottom-0 end-0 m-3"
+      role="alert"
+      aria-live="assertive"
+      aria-atomic="true"
+    >
+      <!-- must add show keyword to show it -->
+      <div class="toast-header">
+        <img src="..." class="rounded me-2" alt="..." />
+        <strong class="me-auto">Bootstrap</strong>
+        <small class="text-body-secondary">11 mins ago</small>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="toast"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="toast-body">Hello, world! This is a toast message.</div>
+    </div>
+
+    <button
+      type="button"
+      class="btn btn-secondary"
+      data-bs-toggle="click"
+      data-bs-placement="top"
+      data-bs-custom-class="custom-tooltip"
+      data-bs-title="This top tooltip is themed via CSS variables."
+    >
+      Custom tooltip
+    </button>
+    <!-- also you can use bootstrap icons 
+          https://icons.getbootstrap.com/ -->
+
+    <form class="row g-3">
+      <div class="col-auto">
+        <label for="staticEmail2" class="visually-hidden">Email</label>
+        <input
+          type="text"
+          readonly
+          class="form-control-plaintext"
+          id="staticEmail2"
+          value="email@example.com"
+        />
+      </div>
+      <div class="col-auto">
+        <label for="inputPassword2" class="visually-hidden">Password</label>
+        <input
+          type="password"
+          class="form-control"
+          id="inputPassword2"
+          placeholder="Password"
+        />
+      </div>
+      <div class="col-auto">
+        <button type="submit" class="btn btn-primary mb-3">
+          Confirm identity
+        </button>
+      </div>
+    </form>
+
+    <select class="form-select" aria-label="Default select example">
+      <option selected>Open this select menu</option>
+      <option value="1">One</option>
+      <option value="2">Two</option>
+      <option value="3">Three</option>
+    </select>
+
+    <label for="range1" class="form-label">Example range</label>
+    <input type="range" class="form-range" id="range1" />
+
+    <div class="form-check form-switch">
+      <input
+        class="form-check-input"
+        type="checkbox"
+        role="switch"
+        id="switchCheckDefault"
+      />
+      <label class="form-check-label" for="switchCheckDefault"
+        >Default switch checkbox input</label
+      >
+    </div>
+    <div class="form-check form-switch">
+      <input
+        class="form-check-input"
+        type="checkbox"
+        role="switch"
+        id="switchCheckChecked"
+        checked
+      />
+      <label class="form-check-label" for="switchCheckChecked"
+        >Checked switch checkbox input</label
+      >
+    </div>
+    <div class="form-check form-switch">
+      <input
+        class="form-check-input"
+        type="checkbox"
+        role="switch"
+        id="switchCheckDisabled"
+        disabled
+      />
+      <label class="form-check-label" for="switchCheckDisabled"
+        >Disabled switch checkbox input</label
+      >
+    </div>
+    <div class="form-check form-switch">
+      <input
+        class="form-check-input"
+        type="checkbox"
+        role="switch"
+        id="switchCheckCheckedDisabled"
+        checked
+        disabled
+      />
+      <label class="form-check-label" for="switchCheckCheckedDisabled"
+        >Disabled checked switch checkbox input</label
+      >
+    </div>
+
+    <div class="input-group mb-3">
+      <span class="input-group-text" id="basic-addon1">@</span>
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Username"
+        aria-label="Username"
+        aria-describedby="basic-addon1"
+      />
+    </div>
+
+    <div class="input-group mb-3">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Recipient’s username"
+        aria-label="Recipient’s username"
+        aria-describedby="basic-addon2"
+      />
+      <span class="input-group-text" id="basic-addon2">@example.com</span>
+    </div>
+
+    <div class="mb-3">
+      <label for="basic-url" class="form-label">Your vanity URL</label>
+      <div class="input-group">
+        <span class="input-group-text" id="basic-addon3"
+          >https://example.com/users/</span
+        >
+        <input
+          type="text"
+          class="form-control"
+          id="basic-url"
+          aria-describedby="basic-addon3 basic-addon4"
+        />
+      </div>
+      <div class="form-text" id="basic-addon4">
+        Example help text goes outside the input group.
+      </div>
+    </div>
+
+    <div class="input-group mb-3">
+      <span class="input-group-text">$</span>
+      <input
+        type="text"
+        class="form-control"
+        aria-label="Amount (to the nearest dollar)"
+      />
+      <span class="input-group-text">.00</span>
+    </div>
+
+    <div class="input-group mb-3">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Username"
+        aria-label="Username"
+      />
+      <span class="input-group-text">@</span>
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Server"
+        aria-label="Server"
+      />
+    </div>
+
+    <div class="input-group">
+      <span class="input-group-text">With textarea</span>
+      <textarea class="form-control" aria-label="With textarea"></textarea>
+    </div>
+
+    <div class="form-floating mb-3">
+      <input
+        type="email"
+        class="form-control"
+        id="floatingInput"
+        placeholder="name@example.com"
+      />
+      <label for="floatingInput">Email address</label>
+    </div>
+    <div class="form-floating">
+      <input
+        type="password"
+        class="form-control"
+        id="floatingPassword"
+        placeholder="Password"
+      />
+      <label for="floatingPassword">Password</label>
+    </div>
+    <!-- nice form component <=!!!-->
+
+    <form class="row g-3 needs-validation" novalidate>
+      <div class="col-md-4">
+        <label for="validationCustom01" class="form-label">First name</label>
+        <input
+          type="text"
+          class="form-control"
+          id="validationCustom01"
+          value="Mark"
+          required
+        />
+        <div class="valid-feedback">Looks good!</div>
+      </div>
+      <div class="col-md-4">
+        <label for="validationCustom02" class="form-label">Last name</label>
+        <input
+          type="text"
+          class="form-control"
+          id="validationCustom02"
+          value="Otto"
+          required
+        />
+        <div class="valid-feedback">Looks good!</div>
+      </div>
+      <div class="col-md-4">
+        <label for="validationCustomUsername" class="form-label"
+          >Username</label
+        >
+        <div class="input-group has-validation">
+          <span class="input-group-text" id="inputGroupPrepend">@</span>
+          <input
+            type="text"
+            class="form-control"
+            id="validationCustomUsername"
+            aria-describedby="inputGroupPrepend"
+            required
+          />
+          <div class="invalid-feedback">Please choose a username.</div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <label for="validationCustom03" class="form-label">City</label>
+        <input
+          type="text"
+          class="form-control"
+          id="validationCustom03"
+          required
+        />
+        <div class="invalid-feedback">Please provide a valid city.</div>
+      </div>
+      <div class="col-md-3">
+        <label for="validationCustom04" class="form-label">State</label>
+        <select class="form-select" id="validationCustom04" required>
+          <option selected disabled value="">Choose...</option>
+          <option>...</option>
+        </select>
+        <div class="invalid-feedback">Please select a valid state.</div>
+      </div>
+      <div class="col-md-3">
+        <label for="validationCustom05" class="form-label">Zip</label>
+        <input
+          type="text"
+          class="form-control"
+          id="validationCustom05"
+          required
+        />
+        <div class="invalid-feedback">Please provide a valid zip.</div>
+      </div>
+      <div class="col-12">
+        <div class="form-check">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            value=""
+            id="invalidCheck"
+            required
+          />
+          <label class="form-check-label" for="invalidCheck">
+            Agree to terms and conditions
+          </label>
+          <div class="invalid-feedback">You must agree before submitting.</div>
+        </div>
+      </div>
+      <div class="col-12">
+        <button class="btn btn-primary" type="submit">Submit form</button>
+      </div>
+    </form>
+    <!-- important for validation <=!!! -->
+
+
+    
+
+    <!-- link bootstrap 2 for animation-->
+    <!-- <script src="js/bootstrap.js"></script> -->
+    <script src="js/bootstrap.bundle.js"></script>
+    <script>
+      // 1. Select all Accordion Collapse elements on the page
+      const accordionCollapses = document.querySelectorAll(
+        ".accordion-collapse",
+      );
+
+      accordionCollapses.forEach((collapseItem) => {
+        // 2. Listen for Bootstrap's event triggered when the collapse finishes expanding
+        collapseItem.addEventListener("shown.bs.collapse", function () {
+          // 3. Smoothly scroll the page so the Accordion content is fully visible
+          this.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest", // Or 'end' to scroll completely to the bottom
+          });
+        });
+      }); //to fix last option problem that the page didn;t scroll to view it
+    </script>
+    <!-- bundle is better becuase it contains popper.js library and other dependencies and safer-->
+    <!-- <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" this for security
+      crossorigin="anonymous" don't send any thing to cdn service i guess
+    ></script> cdn way-->
+  </body>
+</html>

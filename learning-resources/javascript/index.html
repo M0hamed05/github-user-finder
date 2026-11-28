@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script></script>
+  </head>
+  <body>
+    <ul>
+      <li class="active">One</li>
+      <li>Two</li>
+      <li>Three</li>
+    </ul>
+    <div class="content">
+      <div>Div One</div>
+      <div>Div Two</div>
+      <div>Div Three</div>
+    </div>
+
+    <div class="task-parent-form" style="padding: 10px">
+      <form
+        class="task-form"
+        style="
+          padding: 10px;
+          border-radius: 10px;
+          background-color: #eee;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: row;
+          font-size: 20px;
+        "
+      >
+        <input
+          type="text"
+          class="task-text"
+          style="
+            width: 100%;
+            margin: 10px;
+            border: none;
+            border-radius: 2px;
+            font-size: 20px;
+          "
+        />
+        <input
+          type="submit"
+          class="submit-task-button"
+          style="
+            padding: 5px;
+            color: white;
+            background-color: red;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+          "
+          value="Add task"
+        />
+      </form>
+      <div
+        class="tasks-list"
+        style="
+          background-color: #eee;
+          border-radius: 10px;
+          display: flex;
+          flex-direction: column;
+          margin-top: 10px;
+          gap: 10px;
+          padding: 20px;
+        "
+      ></div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

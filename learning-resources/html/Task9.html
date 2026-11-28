@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <!--this for lanaguage en or ar-->
+  <head>
+    <meta charset="UTF-8" />
+    <title>Task9</title>
+  </head>
+  <body>
+    <div class="choose-skill">
+      <div class="skill">Python</div>
+      <label>Skill One</label>
+      <div class="skill">PHP</div>
+      <label>Skill Two</label>
+      <div class="skill">JavaScript</div>
+      <label>Skill Three</label>
+    </div>
+    <!-- this should be changed to  -->
+    <div class="choose-skill" role="group" aria-label="اختر مهاراتك">
+      <div
+        class="skill"
+        id="skill1"
+        role="checkbox"
+        aria-checked="false"
+        tabindex="1"
+        aria-labelledby="label1 skill1"
+      >
+        Python
+      </div>
+      <label id="label1">Skill One</label>
+
+      <div
+        class="skill"
+        id="skill2"
+        role="checkbox"
+        aria-checked="false"
+        tabindex="2"
+        aria-labelledby="label2 skill2"
+      >
+        PHP
+      </div>
+      <label id="label2">Skill Two</label>
+
+      <div
+        class="skill"
+        id="skill3"
+        role="checkbox"
+        aria-checked="false"
+        tabindex="3"
+        aria-labelledby="label3 skill3"
+      >
+        JavaScript
+      </div>
+      <label id="label3">Skill Three</label>
+    </div>
+  </body>
+</html>

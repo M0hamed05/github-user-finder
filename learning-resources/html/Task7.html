@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Task7</title>
+  </head>
+  <body>
+    <form action="Task7.html" method="get">
+      <label>Username</label>
+      <input type="text" autofocus name="username" min="5" max="20" /><br />
+      <label>Email</label>
+      <input type="text" value="o@o.com" readonly name="email" /><br />
+      <label>Token</label>
+      <input
+        type="text"
+        hidden
+        value="b92f1fc2fce391ad7af633723afd3055"
+        name="token"
+      /><br />
+      <input type="reset" value="Empty" /><input type="submit" value="Send" />
+      <br />
+      <hr />
+      <label for="">Skills</label><br />
+
+      <input
+        type="checkbox"
+        name="problemsolving"
+        value="Problem Solving"
+        id="1"
+      />
+      <label for="1">Problem Solving</label>
+
+      <input
+        type="checkbox"
+        name="logicalthinking"
+        value="Logical Thinking"
+        id="2"
+        checked
+        required
+      />
+      <label for="2">Logical Thinking</label>
+
+      <br />
+      <hr />
+      <label for="">Jobs</label><br />
+
+      <input type="radio" name="jobrole" value="Front-End Developer" id="3" />
+      <label for="3">Front-End Developer</label>
+
+      <input
+        type="radio"
+        name="jobrole"
+        value="Back-End Developer"
+        id="4"
+        checked
+      />
+      <label for="4">Back-End Developer</label
+      ><!-- note the name of the radio buttons should be the same-->
+
+      <br />
+      <hr />
+      <label for="5">Choose Book:</label>
+      <select name="versions" id="5">
+        <optgroup label="PHP">
+          <option>v5.0</option>
+          <option>v6.0</option>
+          <option>v7.0</option>
+        </optgroup>
+
+        <optgroup label="Python">
+          <option>v2.0</option>
+          <option>v3.0</option>
+          <option>v3.9</option>
+        </optgroup>
+      </select>
+      <br />
+      <hr />
+      <textarea
+        name="brief"
+        placeholder="Write Here Why You Want To Learn Programming"
+        cols="40"
+        rows="7"
+      ></textarea>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task10</title>
+    <style>
+      .big-div {
+        padding: 10px;
+        margin: 30px auto;
+        text-align: center;
+        background-color: #eee;
+        width: 30%;
+        font-size: 16px;
+        transition-duration: 0.5s;
+      }
+      .big-div:hover {
+        /* margin: auto; you can't use usual values like this */
+        margin-top: 0px;
+      }
+      .small-div {
+        padding: 10px;
+        margin: 30px;
+        text-align: center;
+        background-color: #d4d4d4;
+        font-size: 16px;
+        transition-delay: 0.5s;
+      }
+      .small-div:hover {
+        margin-top: 50px;
+      }
+
+      .task-2:hover {
+        text-align: center;
+        background-color: #eee !important;
+        transition: 0.5s;
+        font-size: 0px !important;
+      }
+      /* .task-2:hover::first-line {
+         content: ""; it workes only for after and before 
+      } */
+      .task-2:hover::after {
+        content: "Elzero";
+        font-size: 20px;
+        color: black;
+      }
+
+      /* :root {
+        --mainColor: #009688;
+        --mainPadding: 10px;
+      } */
+      .task-3 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        padding: 20px;
+        border: 2px solid var(--mainColor, black);
+        margin: 10px;
+        width: 30%;
+        color: var(--mainColor, red);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="big-div">
+      Will Go Up On Hover in Half Second
+      <div class="small-div">Will Go Down After Half Second</div>
+    </div>
+    <br />
+    <hr />
+    <div
+      class="task-2"
+      style="
+        background-color: red;
+        color: white;
+        padding: 20px;
+        border: 1px solid blue;
+        font-size: 80px;
+      "
+    >
+      Hello Div
+    </div>
+    <br />
+    <hr />
+    <div class="task-3">Element</div>
+    <div class="task-3">Element</div>
+    <div class="task-3">Element</div>
+  </body>
+</html>

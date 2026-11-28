@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task7</title>
+    <style>
+      .green {
+        width: 100px;
+        background-color: green;
+        height: 100px;
+        position: absolute;
+        padding: 20px;
+      }
+      .red {
+        width: 100px;
+        background-color: red;
+        height: 100px;
+        position: absolute;
+        padding: 15px;
+      }
+      .blue {
+        width: 100px;
+        background-color: blue;
+        height: 100px;
+        position: absolute;
+        padding: 10px;
+      }
+      .black {
+        width: 100px;
+        background-color: black;
+        height: 100px;
+        position: absolute;
+        padding: 5px;
+      }
+      li {
+        padding: 10px;
+        background-color: white;
+        margin: 5px;
+      }
+      table {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 5px;
+        font-size: 15px;
+      }
+      th {
+        padding: 15px;
+        color: white;
+        background-color: black;
+      }
+      tr {
+        background: #eee;
+      }
+      img {
+        border: 3px white solid;
+        outline: 1px black solid;
+        margin: 10px;
+        width: 50px;
+        height: 50px;
+      }
+      td {
+        padding: 10px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="position: absolute;">
+      <div class="green"></div>
+      <div class="red"></div>
+      <div class="blue"></div>
+      <div class="black"></div>
+    </div>
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <hr />
+    <br />
+    <div
+      style="
+        width: 400px;
+        margin: 10px auto;
+        background-color: #eee;
+        padding: 15px;
+        position: relative;
+        border-top: 5px red solid;
+        border-bottom: 5px red solid;
+        border-left: 5px lightskyblue solid;
+        border-right: 5px lightskyblue solid;
+      "
+    >
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod, sed. Ea
+      ipsum similique quasi rem, fugiat voluptatibus reiciendis nam debitis
+      earum quo veniam laudantium mollitia atque! Laborum ea nam doloribus.
+      <span
+        class="top-left"
+        style="
+          background-color: lightskyblue;
+          padding: 5px;
+          padding-left: 10px;
+          padding-right: 10px;
+          border-right: red 5px solid;
+          position: absolute;
+          top: -15px;
+          left: -15px;
+        "
+        >1</span
+      >
+      <span
+        class="bottom-left"
+        style="
+          background-color: lightskyblue;
+          padding: 5px;
+          padding-left: 10px;
+          padding-right: 10px;
+          border-right: red 5px solid;
+          position: absolute;
+          bottom: -15px;
+          left: -15px;
+        "
+        >2</span
+      >
+      <span
+        class="top-right"
+        style="
+          background-color: lightskyblue;
+          padding: 5px;
+          padding-left: 10px;
+          padding-right: 10px;
+          border-left: red 5px solid;
+          position: absolute;
+          top: -15px;
+          right: -15px;
+        "
+        >3</span
+      >
+      <span
+        class="bottom-right"
+        style="
+          background-color: lightskyblue;
+          padding: 5px;
+          padding-left: 10px;
+          padding-right: 10px;
+          border-left: red 5px solid;
+          position: absolute;
+          bottom: -15px;
+          right: -15px;
+        "
+        >4</span
+      >
+    </div>
+    <br />
+    <hr />
+    <ul style="width: 400px; margin: 10px auto">
+      <li
+        style="
+          background-color: #eee;
+          list-style: none;
+          padding: 10px;
+          margin: 10px;
+        "
+      >
+        HTML
+        <ol start="10">
+          <li>Slim</li>
+          <li>Pugjs</li>
+          <li>HAML</li>
+        </ol>
+      </li>
+      <li
+        style="
+          background-color: #eee;
+          list-style: none;
+          padding: 10px;
+          margin: 10px;
+        "
+      >
+        CSS
+        <ol type="I" start="10">
+          <li>SASS</li>
+          <li>LESS</li>
+          <li>PostCSS</li>
+        </ol>
+      </li>
+      <li
+        style="
+          background-color: #eee;
+          list-style: none;
+          padding: 10px;
+          margin: 10px;
+        "
+      >
+        JavaScript
+        <ul>
+          <li>Vuejs</li>
+          <li>Sveltejs</li>
+        </ul>
+      </li>
+    </ul>
+    <br />
+    <hr />
+    <table>
+      <tr>
+        <th>Avatar</th>
+        <th>Group</th>
+        <th>Name</th>
+        <th>Points</th>
+        <th>Control</th>
+      </tr>
+      <tr>
+        <td>
+          <img src="../../html/imgs/interstellar.jpg" alt="" />
+        </td>
+        <td>Ninga</td>
+        <td>Ahmed Mohamed</td>
+        <td>120</td>
+        <td>
+          <input
+            type="button"
+            value="view"
+            style="
+              border: none;
+              background-color: lightskyblue;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+          <input
+            type="button"
+            value="Delete"
+            style="
+              border: none;
+              background-color: red;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <img src="../../html/imgs/interstellar.jpg" alt="" />
+        </td>
+        <td rowspan="2">Shades</td>
+        <td>Ahmed Mohamed</td>
+
+        <td>180</td>
+        <td>
+          <input
+            type="button"
+            value="view"
+            style="
+              border: none;
+              background-color: lightskyblue;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+          <input
+            type="button"
+            value="Delete"
+            style="
+              border: none;
+              background-color: red;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <img src="../../html/imgs/interstellar.jpg" alt="" />
+        </td>
+        <td>Eman Mohamed</td>
+        <td>160</td>
+        <td>
+          <input
+            type="button"
+            value="view"
+            style="
+              border: none;
+              background-color: lightskyblue;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+          <input
+            type="button"
+            value="Delete"
+            style="
+              border: none;
+              background-color: red;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <img src="../../html/imgs/interstellar.jpg" alt="" />
+        </td>
+        <td rowspan="2">Valhela</td>
+        <td>Mohamed Ibrahim</td>
+        <td>190</td>
+        <td>
+          <input
+            type="button"
+            value="view"
+            style="
+              border: none;
+              background-color: lightskyblue;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+          <input
+            type="button"
+            value="Delete"
+            style="
+              border: none;
+              background-color: red;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <img src="../../html/imgs/interstellar.jpg" alt="" />
+        </td>
+        <td>Noor Atef</td>
+        <td>110</td>
+        <td>
+          <input
+            type="button"
+            value="view"
+            style="
+              border: none;
+              background-color: lightskyblue;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+          <input
+            type="button"
+            value="Delete"
+            style="
+              border: none;
+              background-color: red;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <img src="../../html/imgs/interstellar.jpg" alt="" />
+        </td>
+        <td>Union</td>
+        <td>Ahmed Mohamed</td>
+        <td>90</td>
+        <td>
+          <input
+            type="button"
+            value="view"
+            style="
+              border: none;
+              background-color: lightskyblue;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+          <input
+            type="button"
+            value="Delete"
+            style="
+              border: none;
+              background-color: red;
+              color: white;
+              font-weight: bold;
+              padding: 3px;
+            "
+          />
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

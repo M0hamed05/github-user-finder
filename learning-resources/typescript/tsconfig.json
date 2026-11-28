@@ -1,0 +1,70 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    // "rootDir": "./src",
+    // "outDir": "./dist",
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "nodenext",
+    "target": "esnext",
+    "types": [],
+    // For nodejs:
+    // "lib": ["esnext"],
+    // "types": ["node"],
+    // and npm install -D @types/node
+
+    // Other Outputs
+    "sourceMap": true, //to all debuging
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "rootDir": "./src", //the place of typescript files
+    "outDir": "./dist", //the output place, and can create it if not exists or replace
+    "removeComments": true,
+    //
+    //
+    //
+    "noImplicitAny": false, //means that it doesn't allow to make empty type in function parameters
+    "noImplicitReturns": true, //,means it will not allow to miss the return in function and show warning
+    "noUnusedParameters": true,
+    "noUnusedLocals": true, //both create an error if nothing is used
+    //
+    //
+    //
+    "allowUnreachableCode": false,
+    //
+    //
+    //
+    "preserveConstEnums": true, //saves the const when compling in js
+    //
+    //
+    //
+    "noImplicitOverride": true, //forces to add override key word when extends a class
+    //
+    //
+    //
+    "checkJs": true, //show the erros in js also!
+  }
+}

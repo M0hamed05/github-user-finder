@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task8</title>
+    <style>
+      div {
+        width: 300px;
+        height: 60px;
+        background-color: #eee;
+        padding: 20px;
+        margin: 5px;
+        margin: 10px auto;
+      }
+      div:empty {
+        background-color: red;
+      }
+      .div2 {
+        position: relative;
+      }
+      .div2::first-letter {
+        /* content: ""; not working with this */
+        background-color: red;
+        color: white;
+        padding: 10px;
+        position: absolute;
+        margin-left: -30px;
+        margin-right: 20px;
+      }
+      .p {
+        width: 400px;
+        background-color: #eee;
+        padding: 20px;
+        margin: 5px;
+        margin: 10px auto;
+        position: relative;
+        border-left: #e91e63 solid 5px;
+        counter-increment: c;
+      }
+      .p::before {
+        content: "";
+        position: absolute;
+        border-color: transparent #e91e63 transparent transparent;
+        border-width: 10px;
+        border-style: solid;
+        top: 30%;
+        left: -20px;
+      }
+      .p::after {
+        content: attr(data-person);
+        background-color: #eee;
+        padding: 20px;
+        width: 40px;
+        text-align: center;
+        height: fit-content;
+        position: absolute;
+        left: -120px;
+        top: 0;
+      }
+      .p2 {
+        width: 400px;
+        height: 30px;
+        background-color: #eee;
+        padding: 20px;
+        margin: 5px;
+        margin: 10px auto;
+        position: relative;
+        border-right: #e91e63 solid 5px;
+        counter-increment: counter;
+      }
+      .p2::before {
+        content: counter(counter);
+        height: 50px;
+        width: 15px;
+        text-align: center;
+        
+        padding: 10px;
+        background-color: #e91e63;
+        color: white;
+        position: absolute;
+        top: 0;
+        left: -20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>One</div>
+    <div></div>
+    <div>Three</div>
+    <br />
+    <hr />
+    <div class="div2">1 Hello, Welcome To Elzero Web School</div>
+    <br />
+    <hr />
+    <p data-person="Osama" class="p">
+      This Is Very Very Long Comment Number One
+    </p>
+    <p data-person="Ahmed" class="p">
+      This Is Very Very Long Comment Number Two
+    </p>
+    <p data-person="Sayed" class="p">
+      This Is Very Very Long Comment Number Three
+    </p>
+    <br />
+    <hr />
+    <p class="p2">This Is Very Very Long Product Title</p>
+    <p class="p2">This Is Very Very Long Product Title</p>
+    <p class="p2">This Is Very Very Long Product Title</p>
+    <p class="p2">This Is Very Very Long Product Title</p>
+    <p class="p2">This Is Very Very Long Product Title</p>
+    <p class="p2">This Is Very Very Long Product Title</p>
+  </body>
+</html>

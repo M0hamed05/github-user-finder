@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task15_2_3</title>
+    <style>
+      :root {
+        --mainColor: darkslategrey;
+      }
+      h1 {
+        width: 150px;
+        padding: 10px;
+        margin: 20px auto;
+        text-align: center;
+        background-color: var(--mainColor);
+        color: white;
+        font-size: 25px;
+        font-weight: bold;
+        position: relative;
+      }
+      h1::before {
+        box-sizing: border-box;
+        content: "";
+        width: 200px;
+        height: 100%;
+        background-color: transparent;
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: -1;
+        transform: skewX(20deg);
+        border-left: 10px solid var(--mainColor);
+      }
+      h1::after {
+        box-sizing: border-box;
+        content: "";
+        width: 175px;
+        height: 100%;
+        background-color: var(--mainColor);
+        position: absolute;
+        top: 0;
+        right: 9px;
+        z-index: -1;
+        transform: skewX(20deg);
+      }
+      /* matrix(0, 0, 0.36307, 0, 0, 0 ) */
+    </style>
+  </head>
+  <body>
+    <h1>Elzero</h1>
+  </body>
+</html>

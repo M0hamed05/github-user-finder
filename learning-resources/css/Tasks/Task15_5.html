@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task15_5</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0px;
+      }
+      div {
+        width: 200px;
+        height: 200px;
+        background-color: palevioletred;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        transition: 1s;
+        transform-origin: right center;
+        transform-style: preserve-3d;
+      }
+      div:hover {
+        transform: translateX(-100%) rotateY(180deg);
+        background-color: dodgerblue;
+      }
+      div:hover::before {
+        content: "Back";
+        transform: rotateY(180deg);
+      }
+      div::before {
+        content: "Front";
+      }
+      #div:hover {
+        transform: rotateX(180deg);
+        background-color: dodgerblue;
+      }
+      #div:hover::before {
+        content: "Back";
+        transform: rotatex(180deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div></div>
+    <div id="div"></div>
+  </body>
+</html>

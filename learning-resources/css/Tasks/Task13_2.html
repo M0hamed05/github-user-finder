@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task13_2</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        color: white;
+        margin: 0px; /*to make it fullscreen*/
+      }
+      :root {
+        --mainPadding: 15px;
+      }
+      .layout {
+        display: grid;
+        min-height: 100vh; /* Full viewport height */
+        /* min height is t he best practice bceuase it is not fixed and it allows it fit the content
+        and it is best practive */
+        grid-template-columns: repeat(6, auto);
+        grid-template-rows: auto 1fr auto; /* to make the middle fit tall the content*/
+      }
+      header::before {
+        content: "Header";
+      }
+      section::before {
+        content: "Section";
+      }
+      aside::before {
+        content: "Aside";
+      }
+      footer::before {
+        content: "Footer";
+      }
+      header {
+        background-color: deepskyblue;
+        padding: var(--mainPadding);
+        /* grid-column: 1/7; 
+        you can replace this with this bceause -1 refers to the last column*/
+        grid-column: 1/-1;
+      }
+      section {
+        background-color: #ff5722;
+        padding: var(--mainPadding);
+        grid-column: 1/5;
+      }
+      aside {
+        background-color: #607d8b;
+        padding: var(--mainPadding);
+        grid-column: 5/7;
+      }
+      footer {
+        background-color: #009688;
+        padding: var(--mainPadding);
+        grid-column: 1/7;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="layout">
+      <header></header>
+      <section></section>
+      <aside></aside>
+      <footer></footer>
+    </div>
+  </body>
+</html>

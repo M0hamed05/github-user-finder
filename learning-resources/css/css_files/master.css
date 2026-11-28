@@ -1,0 +1,1856 @@
+.p1 {
+  color: rgb(4, 0, 255);
+  font-size: medium;
+}
+#p1 {
+  color: chartreuse;
+  font-size: medium;
+}
+/* 1
+. for class
+# for id 
+*/
+
+/* 2
+it moves line by line and preform the last line action
+and if there external style the elements that effected with it won't be affected by this
+
+ */
+
+/* 3 
+ In css, prefer to use Kabab Case like: user-name
+ */
+
+/* 4 */
+.div1 {
+  background-color: aliceblue; /*Color name*/
+  background-color: rgba(
+    0,
+    255,
+    0,
+    0.5
+  ); /*Color rgb (red, green,blue, opacity)*/
+  background-color: #00ff00; /* Color Hex Code: 00 min = 0, FF max = 255*/
+  background-image: url("../../html/imgs/interstellar.jpg");
+  background-repeat: repeat-x;
+  background-size: 100%;
+}
+
+.div2 {
+  background-image: url("../../html/imgs/interstellar.jpg");
+  /* background-attachment: fixed; */
+  background-position: right top; /*you can use pixels like: 100px 200px, or precents like 50% or 50%*/
+  background-repeat: no-repeat;
+  background-size: contain; /* auto: like nothing happend, cover: covers the content*/
+  background-color: dimgrey;
+}
+
+/* padding */
+.div3 {
+  background-color: dimgrey;
+  /* if padding: 10px means that the padding from all sides also it takes from what front of it incase of 3 padding values */
+  /* top right botoom left */
+  /* padding: 5px 20px 5px; */
+  padding: 0 0 10px; /* the last one is the left and will take from the right (0)*/
+}
+
+/* margin 
+same as padding but from outside (margin min pra )
+allows nigative numbers
+should have px next to it
+if you add auto add to the right and left
+note that you can't apply top or bottom because div uses an exact height
+*/
+.div4 {
+  background-color: dimgrey;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* border 
+you can change the size of the width in any column or row and same  for color but can't be in summarized border
+*/
+.div5 {
+  border-color: black;
+  border-width: 10px;
+  border-style: solid dashed solid solid;
+  /* this can be converted to
+   border:10px black solid
+   */
+}
+
+/* Outline
+it can't be changed for more than one direction
+*/
+.div6 {
+  border: 10px blue solid;
+  border-radius: 20px;
+  outline: 10px red solid;
+}
+
+/* display
+   Block:
+      - Take full width If no width witten
+      - Add Line  Break
+      - Respect Padding, margin, width, height
+
+   Inline:
+      - Don't add Line  Break
+      - Respect Padding and  margin for left and right not top or bottom
+      - Background color doesn't respect the top and bottom padding so it may go behind the div that under it   
+
+   Inline Block:
+      - Allow elements before and next to it
+      - Respect Padding, margin, width, height
+*/
+.div7 {
+  background-color: #00ff00;
+  padding: 10px;
+  height: 10px;
+}
+
+/* Element Visibility and Use Cases 
+dispay: none; Used for example in questions
+visibility: hidden; Used to hide it, but leave the spaces for the element
+*/
+.div8 {
+  /* display: none; */
+  visibility: hidden;
+}
+
+/* Grouping Multiple Selectors*/
+.div9 {
+  background-color: antiquewhite;
+}
+.s1,
+.s2 {
+  font-size: large;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+/* Nesting
+Prevent override becuase of duplecated class names */
+.div10 p {
+  background-color: darkmagenta;
+  color: white;
+}
+
+/* Dimensions - Width And Height */
+.div11 {
+  display: inline block;
+  padding: 10px;
+  margin: 20px;
+  font-size: 20px;
+}
+.d22,
+.d11 {
+  background-color: rgb(69, 206, 206);
+  display: inline-block;
+  margin: 10px;
+  min-width: 400px; /* means that this is the defualt but if the content moves bigger than this it will extended*/
+  max-width: 400px /*Like a breakpoint*/;
+  width: fit-content; /* to make sure that the width fis the content*/
+}
+
+/* Overflow - Overflow-X And Overflow-Y
+refers to the content that is cutted because of the background space */
+.div12 {
+  background-color: cornsilk;
+  height: 20px;
+  overflow: auto; /* hiddden hide the content
+      scroll include a scroll
+      auto is the best remove the scroll section if not important 
+      
+      overflow-x for left and right (important to be overflow-x: hidden)
+      overflow-y for top and bottom*/
+}
+
+/* Text - Color And Shadow */
+.div13 {
+  background-color: cyan;
+  margin: 20px;
+  text-align: center;
+  text-shadow: 1px 1px 0 red;
+  font-size: 20px;
+  /* text-shadow: W-shadow v-Shadow Blur Color */
+}
+
+/* Text - Alignment*/
+.div14 {
+  text-align: right;
+  direction: ltr; /* more prefered*/
+  /* You can control the text that with image vertical-align */
+}
+
+/* Text - Decoration And Transform 
+Decoration highly used in removing the underline of linkes*/
+/* Advice: Use the uppercase and lowercase in Css, Don't use the uppercase and lowercase letters in HTML(all lowercase) */
+.div15 a {
+  text-decoration: none;
+  font-size: 23px;
+  color: white;
+  background-color: rgb(1, 100, 107);
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+  display: inline-block;
+  text-transform: uppercase;
+}
+.div15 a:hover {
+  background-color: rgb(102, 218, 226);
+}
+
+/*Text - Spacing
+ */
+.div16 h3 {
+  background-color: aliceblue;
+  letter-spacing: 2rem; /* create a space between letters*/
+  text-indent: 10rem; /*Create a space before the text*/
+}
+.div16 p {
+  background-color: aliceblue;
+  font-size: large;
+  line-height: 1.7rem; /* create a space between lines*/
+  word-spacing: 3rem; /* create spaces between words not letters*/
+  /* white-space: nowrap; don't create a breakline the content will go over the width */
+  word-break: break-all; /* create a breakline and makes it look good by no verflow*/
+}
+
+/*Text - Overflow And Use Cases */
+.div17 {
+  font-size: 20px;
+  width: 300px;
+  white-space: nowrap;
+  padding: 2rem;
+  background-color: rgb(130, 226, 226);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Inheritance 
+This inherit from the top body, but no inherit all attributes
+The div can inherit attibute from the parent just like this example
+*/
+.div18 {
+  background-color: inherit;
+}
+
+/* Typography - Font Family
+You can use online fonts*/
+.div19 {
+  background-color: antiquewhite;
+  padding: 10px;
+  font-family:
+    Arial, Helvetica, sans-serif; /* because of the first didn't work will go to the next*/
+  font-size: 20px;
+}
+.div19 .p11 {
+  font-family: sans-serif;
+}
+.div19 .p22 {
+  font-family: serif;
+}
+.div19 .p33 {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+/* Font Size And CSS Units 
+px  => normal
+em  => inherit from the parent the px and equals it
+      for example parent font size = 16px then 1em = 16px
+
+rem => equals the html font size 1rem = 16px
+
+precentage => precent of the body font size
+
+vm => viewportmodel takes width of the page and flexable and takes from the body and
+*/
+.div20 {
+  font-size: 3vw; /*Won't change if you change the size of the page*/
+}
+
+/* Font Style And Variant And Weight */
+.div21 {
+  font-style: italic;
+  font-variant: small-caps; /*smaller than usual bold use text-transform better*/
+  font-weight: bold;
+}
+
+/* Mouse Cursor */
+.div22 p {
+  cursor: cell; /*funny*/
+}
+
+/* Float And Clear */
+.div23 {
+  background-color: rebeccapurple;
+  padding: 10px;
+  /* overflow: hidden; this for the position absolute of float that makes it or you can add height, but not prefered.
+   Also overflow will cut a a menue if there*/
+  /* to fix this problem add clear in a last p element in the div */
+}
+.div23 div {
+  padding: 10px;
+  margin: 10px;
+  text-align: center;
+  background-color: aliceblue;
+  width: 21.7%;
+  /* display: inline-block;
+  inline block is not prefered in orgainze the elements because it leaves some space between them */
+  float: left;
+}
+.div23 .clear {
+  clear: both;
+}
+
+/* Calculation 
+Content width is 100%
+4 spaces *  1 => 6% from width
+96 avalible space
+4 elements the width is (96-margin)% / 4
+*/
+.div24 div {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  background-color: rgb(112, 109, 109);
+  float: left;
+  width: calc(92% / 4);
+  margin: 1%;
+}
+
+/* Opacity 
+  Used maybe to fox on some other content
+*/
+.div25 {
+  opacity: 0.4;
+}
+
+/* Position */
+.div26 {
+  /* position: static;  the normal one */
+  /* position: relative; which makes the div moves on itself and go over other elements (Free element)*/
+  /* position: absolute; moves depending on the last relative element */
+  /* position: fixed depending on the screen; */
+  /* position: sticky; sticks with a specfiv place you decided
+    top:20px */
+  border: 0px solid black;
+}
+
+/* Z-Index */
+.div27 .one {
+  z-index: 3; /* make it on the top  related to layers and changes what go over what*/
+  /*should work with position*/
+  /* There is also z-index = -1 it gets it behind all elements */
+}
+
+/* Lists Styling */
+.div28 ul {
+  list-style-type: georgian; /*type of circle before the elements*/
+  list-style-position: outside; /*remove the circles from the desgin */
+  /* You can also remove cricles with images */
+  list-style: none; /*to remove the cricle*/
+  /* padding: 0px; remove the spaces*/
+}
+.div28 li {
+  background-color: rgb(157, 164, 145);
+  margin-bottom: 10px;
+}
+
+/* Table Styling */
+.div29 {
+  font-size: 20px;
+}
+.div29 table {
+  margin: 10px auto;
+  width: 90%;
+  text-align: center;
+  border: 1px solid black;
+  padding: 5px;
+  border-spacing: 3px;
+}
+.div29 table thead td {
+  background-color: #a8a5a5;
+  padding: 10px;
+  /* you don't have to type border:... bcuase it is has been made in table */
+}
+.div29 table td {
+  background-color: #eee;
+  padding: 8px;
+}
+
+/* Pseudo Classes means for actions like hover it is  a pseudo class(Fake class becuase it is an action) */
+.div30 #ch:checked {
+  margin: 10px;
+}
+.div30 a:visited {
+  color: red;
+}
+.div:empty {
+  border: 2px solid black;
+}
+
+/*First Letter, First Line, Selection
+:: not : beacuse the :: refers to pseudo element and : to pseudo class */
+.div31 .class1::first-letter {
+  color: white;
+  background-color: red;
+  font-size: 40px;
+  font-weight: bold;
+}
+.div31 .class2::first-line {
+  color: rgb(112, 2, 2);
+  font-size: 20px;
+  font-weight: bold;
+}
+.div31 .class3::selection {
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+
+/* Pseudo Elements - Before, After, Content */
+.div32 .parent {
+  margin-bottom: 20px;
+  overflow: hidden; /*shuold be here to create the breakline between divs*/
+}
+.div32 .parent .user {
+  background-color: #eee;
+  width: 50px;
+  margin-right: 20px;
+  padding: 10px;
+  height: 55.5px;
+  float: left;
+  font-size: 50px;
+  text-align: center;
+}
+.div32 .parent .one {
+  background-color: #eee;
+  padding: 10px;
+  width: 600px;
+  float: left;
+  position: relative;
+}
+
+.div32 .parent .one::after {
+  content: ""; /* must be added */
+  height: 100%;
+  background-color: #00ff00;
+  width: 8px;
+  position: absolute; /*must be added to make it free to be edited*/
+  top: 0; /*start from top*/
+  right: 0; /*start from right and thats is required and you can add negative values to go outside*/
+}
+/* .div32 .parent .one::before {
+  content: ""; /* must be added 
+  height: 100%;
+  background-color: #00ff00;
+  width: 8px;
+  position: absolute; /*must be added to make it free to be edited
+  top: 0; /*start from top
+  left: 0; /*start from right and thats is required and you can add negative values to go outside}
+*/
+.div32 .parent .one::before {
+  /* content: "New content";you can add new content by this way */
+  content: "";
+  position: absolute;
+  border-color: transparent #00ff00 transparent transparent;
+  border-width: 10px;
+  border-style: solid;
+  top: 40%;
+  left: -22px;
+}
+
+/*  Pseudo Elements - Content And Trainings */
+.div33 div {
+  counter-increment: myCounter; /*Counter*/
+}
+.div33 .div111::after {
+  content: counter(myCounter); /*here yuo implement the counter*/
+}
+.div33 .div112::after {
+  content: counter(myCounter); /*here yuo implement the counter*/
+}
+.div33 .div111::before {
+  content: attr(data-text); /*here yo implement the counter*/
+}
+/* Also you can user hover before like .div33 .div111:hover::before, will add cotent before it */
+.div33 ul {
+  list-style: none;
+}
+.div33 li {
+  position: relative; /*should be there*/
+  margin: 10px;
+}
+.div33 li::before {
+  content: "";
+  position: absolute;
+  border-color: transparent #00ff00 transparent transparent;
+  border-width: 10px;
+  border-style: solid;
+  margin-left: -10px;
+  position: absolute;
+  left: -22px;
+}
+
+/* Vendor Prefixes 
+Case:
+1- New CSS feature appeared
+2- Browesers tests the feature in version X
+3- Browesers add prefix to give developers the ability to use it
+4-  The feature is fully in version y, no need for prefix
+
+-webkit- -> chrome, Safari, New Opera version
+-moz- -> FireFox
+-ms- -> Internet explorer, Edge
+-o- -> Old version of Opera 
+
+you can visit https://caniuse.com/ to check it
+also there are extinstions to add the prefix
+There are a Task Runner helps in that point
+*/
+.div34 {
+  /* -webkit-border-image: 0px; */
+  /* -moz-border-image: auto; */
+  /* -o-animation: alternate; */
+  /* -ms-behavior:inherit */
+  border-radius: 10px;
+}
+.div34 a {
+  padding: 10px;
+  margin: 10px;
+  background-color: darkcyan;
+  color: white;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  width: fit-content;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  display: inline-block;
+  border-radius: 8px;
+  transition: 0.1s ease;
+}
+.div34 a:hover {
+  border-bottom: whitesmoke 4px solid;
+  padding-left: 20px;
+  padding-right: 15px;
+}
+.div34 a:hover::after {
+  content: "  >";
+}
+.div34 {
+  /* margin: auto; 
+  text-algin: center is enough for makeing the button in the center */
+  text-align: center;
+  background-color: #a8a5a5;
+}
+
+/* Border Radius */
+.div35 {
+  background-color: red;
+  border-radius: 10px;
+  text-align: center;
+  padding: 100px;
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+  width: fit-content;
+  margin: 20px auto;
+  border-radius: 50%;
+  outline: 10px solid black;
+  /*there is borde-top-left and so on you can also use two values 10px 10px and so on*/
+}
+.div35-contatiner {
+  text-align: center;
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+  width: fit-content;
+  margin: 20px auto;
+  outline: 10px solid black;
+}
+
+/* Box Shadows
+Box shadows for boxes and text shadows for shadows
+x shadow, y shadow, blur, spread, color, inset
+ */
+.div36 {
+  text-align: center;
+  font-size: 20px;
+  background-color: #eee;
+  font-weight: bold;
+  width: fit-content;
+  margin: 20px auto;
+  width: 100px;
+  height: 100px;
+  box-shadow: 0px 0px 10px 10px black;
+  /* box-shadow: 0px 0px 0px 10px black;like border */
+  /* you can add more than one shadow */
+}
+
+/* Box Model and Box Sizing*/
+.div37 {
+  height: fit-content;
+  width: fit-content;
+  overflow: auto;
+}
+.div37 .one111 {
+  background-color: #eee;
+  padding: 20px;
+  float: left;
+  width: 570px;
+  text-align: center;
+  border: 10px solid red;
+  box-sizing: content-box; /*the usual content-box and the above each others*/
+  box-sizing: border-box; /*now they are next to each others, making the inside width smaller, 
+  but respect the height of the border, if you add height you add it with the border no the content as content-box
+  also you all for all element if needed with *{ box-sizing: border-box; } */
+}
+
+/* Transition */
+.div38 {
+  overflow: auto;
+  /* height: auto; it will grow it needed */
+  height: fit-content;
+}
+.one123 {
+  background-color: #a8a5a5;
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  transition-duration: 9s;
+  transition-delay: 1s; /*default 0*/
+  transition-duration: ease-in;
+  /* transition-property: all; not really prefered so that all elements will move around */
+  /* transition-property: margin,padding; this will do the transition for margin and padding only not any anthor elements */
+  /* transition-timing-function: 
+     ease-> the deafult is fast,slow
+     linear-> same speed in all time
+     ease-in-> slow-usual
+     ease-out-> usual-slow 
+     ease-in-out-> slow-usual-slow*/
+  /* Short hand way
+  transition: width 2s, height 1s(all->property 0.5s->duration, 2s->delay ease->timing-function) */
+}
+.div38 .one123:hover {
+  transform: scale(
+    2
+  ); /*dude, this is visual the width and height is still the same!
+      for the parent to get heigher it won't work with this becuase it is visual
+      there is also attribute zoom and this what changes the actual width and height
+      GOOD NOTE*/
+}
+/* .div38 .one123:hover + .div38 {
+  transform: scale(2);
+} won't work because it is outside it */
+/* .div38:has(.one123:hover) + .div38{
+  transform: scale(2);
+ } */
+/* .btn1:hover + .btn2  to effect the hover on anthor button */
+
+/* !Important Declaration And Use Cases */
+.div39 {
+  background-color: #eee !important; /*!important means that this is the most important no any attribute overrides it*/
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+}
+
+/* The Margin Collapse 
+1- vertical margin collpase only means if you add margin top and margin bottom the collpase leads to take one margin side not both
+2- it takes the bigger margin
+3- margin collapse between the elements that has nothing between*/
+.div40 {
+  background-color: #757373;
+  width: 900px;
+  height: 200px;
+  margin: 20px auto;
+}
+.div40 .d111 {
+  height: 40%;
+  background-color: red;
+  margin-bottom: 20px;
+}
+.div40 .d222 {
+  height: 40%;
+  margin-top: 30px;
+  background-color: green;
+}
+/* the space betweem these two divs is 30px */
+
+/* CSS Variables And Trainings 
+   Global Varible
+   Local Varible
+   use your name by
+   var(varible Name, Fallback Value)
+   Fallback will work if there a problem with the variable */
+:root {
+  --maincolor: blue; /*should be there --before the name*/
+  /* also you can add this inside usual div not inside root only */
+  /* you should add main things in this */
+  --mainPadding: 20px;
+}
+.div41 {
+  width: 900px;
+  margin: 20px auto;
+}
+.div41 div {
+  background-color: var(-maincolor, black);
+  color: var(--maincolor);
+  padding: calc(20px + var(--mainPadding));
+  margin-bottom: 20px;
+}
+.div41 h2 {
+  --mainColor: black;
+  background-color: #eeeeee;
+  color: var(--maincolor);
+  padding: 20px 15px;
+  margin-bottom: 20px;
+}
+.div41 p {
+  background-color: #eeeeee;
+  color: var(--maincolor);
+  padding: 20px 15px;
+  margin-bottom: 20px;
+}
+.div41 a:hover {
+  color: var(--maincolor);
+}
+.div41 .lol {
+  --maincolor: black;
+  background-color: #eeeeee;
+  color: var(--maincolor);
+  /* not really used */
+}
+
+/* Flex box parent - Direction, Wrap, Flow
+Atribute for 
+Parent:
+display: flex; to make the element flexbox, start flexible box
+flex-direction: row; default row, there are also row-reverse, column, column-reverse
+remember direction :ltr or rtl
+flex-wrap: nowrap;(default) which it is important if there any new element, there are also wrap to allow it go down as normal,
+aslo there are wrap-reverse
+there are also shorter way
+flex-flow: flex-direction, flex-wrap
+*/
+.div42 {
+  width: 900px;
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+.div42 h3 {
+  margin-bottom: 10px;
+}
+.div42 hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+.div42 .flex,
+.div42 .float {
+  background-color: #eee;
+  padding: 15px;
+}
+.div42 .flex {
+  display: flex;
+}
+.div42 .flex > div {
+  flex: 1;
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+.div42 .float {
+  overflow: hidden;
+}
+.div42 .float > div {
+  float: left;
+  width: 25%;
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  box-sizing: border-box;
+}
+
+/* Flex Box Parent - Justify Content
+justify-content:flex-end, better than float:left, flex-start(the default) 
+space between -> it adds the spaces between elements automatically
+space around -> like between but adds around the elements not between only
+space evenly -> adds both*/
+.div43 {
+  width: 900px;
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+.div43 h3 {
+  margin-bottom: 10px;
+}
+.div43 .flex {
+  background-color: #eee;
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.div43 .flex > div {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 24%;
+  margin: 2px;
+}
+
+/* Flex Box Parent - Align Items
+default is algin-items: stretch, the height of the next content will be stretched with other contents if no height is set
+align-items:center,flex-end */
+.div44 {
+  width: 900px;
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+.div44 h3 {
+  margin-bottom: 10px;
+}
+.div44 .flex {
+  background-color: #eee;
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.div44 .flex > div {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 24%;
+  margin: 2px;
+}
+.div444 {
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  background-color: #00ff00;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+/* Flex Box Parent - Align Content */
+.div45 {
+  width: 900px;
+  height: 400px;
+  margin: 50px auto;
+  font-family: sans-serif;
+}
+.div45 h3 {
+  margin-bottom: 10px;
+}
+.div45 .flex {
+  background-color: #eee;
+  padding: 15px;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start; /*it deals with the whole content not items*/
+}
+.div45 .flex > div {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 24%;
+  margin: 2px;
+}
+
+/* Grow, Shrink, Order */
+.div46 {
+  width: 900px;
+  margin: 50px auto;
+  font-family: sans-serif;
+}
+.div46 h3 {
+  margin-bottom: 10px;
+}
+.div46 .flex {
+  background-color: #eee;
+  padding: 15px;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start; /*it deals with the whole content not items*/
+  /* flex-grow: 0; default value*/
+  flex-grow: 1; /*means that they will gorw with to fill the size of the parent with the same size
+  can be used for specific element
+  flex-shrinK: 1 default, it means that one element will take the effects maybe if you want shrink to fill the empty space
+  order of the element can changed with order: what you want, of course you have to add flex to use it*/
+}
+.div46 .flex > div {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 24%;
+  margin: 2px;
+}
+
+/* Flex Box Child - Flex Basis, Flex Shorthand 
+flex-basis: 300px it works with the flex direction not width or hieght and respect the max width
+flex: grow, shrink, basis =>  0 1 auto
+you can also use inline-flex like display flex*/
+.div47 .flex {
+  background-color: #eee;
+  padding: 15px;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start;
+  flex-grow: 1;
+}
+.div47 .flex > div {
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 15%;
+  margin: 2px;
+}
+
+/* Flex Box Child - Align Self, Games, Task 
+You can use algin self to edit the place of an element*/
+.div48 {
+  font-size: 20px;
+}
+
+/* Finish Flex Froggy Game */
+.div49 {
+  font-size: 20px;
+}
+
+/* Filters*/
+.div50 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.div50 img {
+  width: 300px;
+  transition: 0.5s;
+  filter: grayscale(100%); /* makes it black and white */
+  filter: blur(4px); /*makes it blur*/
+  /* there is invert also */
+  /* make sure that you can use these effects on any web browser by checking it on can i use website */
+}
+img:hover {
+  filter: grayscale(0);
+  filter: blur(0px);
+}
+
+/* Gradients 
+linear-gradient(direction || angle.,color stop 1, color stop 2, ...)*/
+.div51 {
+  /* width: 200px;
+  height: 200px;
+  margin: 10px auto;
+  background-image: linear-gradient(to right, red, green);
+  /* you replace to right with to bottom
+  or anthor way 0deg to 360deg 
+  and you can add opacity on the colors
+  background-image: linear-gradient(to right, red 50%, green);
+  50% means that will take 50% of the size */
+  width: 400px;
+  height: 200px;
+  background-color: #eee;
+  margin: 20px auto;
+  position: relative;
+  padding: 10px;
+}
+.div51::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 100%;
+  background-color: red;
+  height: 5px;
+  background-image: linear-gradient(
+    to right,
+    #2980b9 20%,
+    #27ae60 20%,
+    #27ae60 40%,
+    #d35400 40%,
+    #d35400 60%,
+    #8e44ad 60%,
+    #8e44ad 80%,
+    #c0392b 80%
+  );
+}
+
+/* Pointer Events And Caret Color */
+.div52 input {
+  caret-color: red;
+  /* changes the | color */
+}
+.div52 a {
+  pointer-events: none;
+  /* disable the button action */
+}
+
+/* ///////////////////////////////////////////////////////////////////////////// */
+/* Grid - Parent - Template Columns 
+display: grid | inline-grid
+grid-template columns => [Number of Columns In] => [PX, %, auto, repeat(numOfCulomns, auto), Mix, fraction]*/
+.div53 {
+  box-sizing: border-box;
+  margin: 20px auto;
+  width: 800px;
+  height: 500px;
+  background-color: #ddd;
+  display: grid;
+  grid-template-columns: repeat(2, auto) repeat(2, 1fr);
+  /* repeat here means will repeat 2 columns and the size will fit the content becuase of auto
+     second repeat will take the rest space becuase of fr */
+}
+.div53 div {
+  background-color: red;
+  color: white;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Grid - Parent - Template Rows And Gap
+   grid-template-rows: [Number Of Rows In] => [Px, %, Auto, Fraction, Repeat, Mix]
+   gap: [Row Gap] [Column Gap] */
+.div54 {
+  box-sizing: border-box;
+  margin: 20px auto;
+  width: 800px;
+  height: 500px;
+  background-color: #ddd;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  grid-template-rows: 100px 200px 2fr;
+  /* means that the first column is 100px second is 200px and so on as you go like the columns */
+  row-gap: 20px;
+  column-gap: 10px;
+  gap: 20px 10px;
+}
+.div54 div {
+  background-color: red;
+  border: 1px solid black;
+  color: white;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Grid - Parent - Justify Content And Align Content */
+.div55 {
+  box-sizing: border-box;
+  margin: 20px auto;
+  width: 800px;
+  height: 500px;
+  background-color: #ddd;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  grid-template-rows: 100px 100px 100px;
+  /* row-gap: 20px;
+  column-gap: 10px; */
+  gap: 10px;
+  justify-content: flex-end; /* will work if there empty space, mean no fr 
+  like flex*/
+  justify-content: space-around; /*space evenly makes the spaces between them are equal*/
+  align-content: center;
+  align-items: center;
+  /* note that algin content removes the width and makes it auto */
+  /* 
+    justify -> horizontal
+    algin -> vertical
+    items -> inside
+    content -> outside
+   */
+}
+.div55 div {
+  background-color: red;
+  border: 1px solid black;
+  color: white;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Grid - Parent - Complete Layout With Template Areas */
+.div56 {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  background-color: #eee;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: 50px auto 50px;
+  grid-template-areas:
+    "logo logo nav nav nav nav nav nav nav nav"
+    "cont cont cont cont cont cont cont . side side"
+    "foot foot foot foot foot foot foot foot foot foot";
+  /* there are 10 columns and they are separeted as shown in areas
+    also they should be exactly 10 columns to be save for visual bug 
+    . for empty column not taken be any thing*/
+}
+.div56 ul {
+  list-style: none;
+}
+.div56 ul li {
+  display: inline-block;
+}
+.div56 h2 {
+  margin: 0;
+  grid-area: logo;
+  background-color: red;
+  color: white;
+}
+.div56 nav {
+  grid-area: nav;
+  background-color: blue;
+  color: white;
+}
+.div56 section {
+  grid-area: cont;
+  background-color: yellow;
+  color: white;
+}
+.div56 aside {
+  grid-area: side;
+  background-color: green;
+  color: white;
+}
+.div56 footer {
+  grid-area: foot;
+  background-color: black;
+  color: white;
+}
+
+/*  Grid - Child - Grid Column And Grid Row */
+.div57 {
+  margin: 20px auto;
+  width: 800px;
+  height: 500px;
+  background-color: #ddd;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(3, auto);
+  gap: 10px 10px;
+}
+.div57 div {
+  background-color: red;
+  color: white;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+/* element style{
+    grid-column:1/5 means that it will take 4 columns space, if second number is like numbers of columns if will take add a new column
+    you can use span 4 instead of 1/5
+    2 means that you wil start from column 2
+    2 /span 3 means start from second column and take 3 columns space
+    and same for row
+    it is shortcut for grid-column-start for example
+} */
+
+/*  Grid - Child - Grid Area And Trainings
+    grid-area: [Grid-Row-Start] [Grid-Column-Start] [Grid-Row-End] [Grid-Column-End]
+*/
+.div58 {
+  margin: 20px auto;
+  width: 800px;
+  height: 500px;
+  background-color: #ddd;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(3, auto);
+  gap: 10px 10px;
+}
+.div58 div {
+  background-color: red;
+  color: white;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+/* this can be shortcut from to
+grid-row-start: 2;
+grid-column-start: 2;
+grid-row-end: 5;
+grid-column-end: 6;
+can replace with this
+grid-row: 2/5; grid-column: 2/6;
+also to this
+grid-area: 2/2/5/6 */
+
+/* Grid - Min, Max And Auto Fill */
+.div59 {
+  margin: 20px auto;
+  height: 500px;
+  background-color: #ddd;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  /* minmax(min,max) means that first column should start from 200px and ends up with 1fr*/
+}
+.div59 div {
+  background-color: red;
+  color: white;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Finish The Grid Garden Game 
+you can use order also
+grid-template: 
+/* Format: grid-template: [rows] / [columns]; 
+  grid-template: 100px 200px / 1fr 2fr; 
+ Row 1: 100px, Row 2: 200px | Column 1: 1fr, Column 2: 2fr 
+ there is anthor template for using it*/
+.div60 {
+  font-size: 20px;
+}
+
+/* 2D Transform - Scale 
+make the element stretch from the position you want x or y or both*/
+.div61 {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: greenyellow;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+  transform: scaleX(2);
+  transform: scaleY(4);
+  transform: scale(
+    2
+  ); /*means scale(2,2) it will take from the frist value
+  if -1 it will flip*/
+  /* you can use it zoom the image when hover overs it 
+  there is zoom also better than this in some other ways*/
+}
+
+/* 2D Transform - Rotate 
+    deg =>Degress
+    rad => radians
+    grad => gradians
+    turn => Turn
+    */
+.div62 {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255 0 0 / 39%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+  transition: 1s;
+}
+.div62:hover {
+  transform: rotate(360deg);
+  /* if -360deg will rotate the oppsite way */
+  background-color: red;
+  width: 400px;
+  height: 400px;
+  font-size: 50px;
+  background-color: #00ff00;
+  border-radius: 50%;
+  box-shadow: 0px 0px 20px 5px lightskyblue;
+  color: red;
+  border: 10px solid red;
+}
+
+/* 2D Transform - Translate */
+.div63 {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255 0 0 / 39%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+}
+.div63:hover {
+  transform: translate(-100px, -100px);
+  /* means that will move x -100px then y -100px
+    if you put only one value the second will be 0
+    -> this is better than positions, top,left...
+    don't forget to use prefixes */
+}
+
+/* 2D Transform - Skew */
+.div64 h2 {
+  position: relative;
+  color: white;
+  margin: 20px auto;
+  width: fit-content;
+  padding: 20px;
+}
+.div64 h2::before {
+  content: "";
+  background-color: red;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.div64 {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255 0 0 / 39%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+  transition: 0.5s;
+}
+.div64:hover {
+  transform: skewX(20deg);
+  transform: skewY(40deg);
+  transform: scale(20deg, 20deg);
+  /* most used is skewX because it makes the most known look  */
+}
+
+/* 2D Transform - Matrix 
+  matrix( scaleX(), skewY(), skewX(), ScaleY(), translateX(),translateY())*/
+.div65 {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255 0 0 / 39%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+  transition: 0.5s; /*should be in the main div to toggle every action*/
+}
+.div65:hover {
+  transform: matrix(2, 0, 0.2, 1.5, 0, 0);
+  /* the skew value here is tan of angle */
+  transform: translateX(20px) translateY(20px) scaleX(1.2) skewY(15deg)
+    skewX(0deg) scaleY(1.2);
+  /* this is the same */
+}
+
+/* Transform - Origin
+  Syntax
+  Default Values => 50% 50% 0
+  2D Transform => transform-origin(X, Y)
+  3D Transform => transform-origin(X, Y, Z)
+  X-Axis
+  - CSS Unit [px, em, rem]
+  - %
+  - Keyword
+  -- Left = 0%
+  -- Center = 50%
+  -- Right = 100%
+  Y-Axis
+  - CSS Unit [px, em, rem]
+  - %
+  - Keyword
+  -- Top = 0%
+  -- Center = 50%
+  -- Bottom = 100%
+   */
+.div66 {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255 0 0 / 39%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+}
+.div66:hover {
+  transform-origin: 0 50%;
+  transform: rotate(100deg);
+  /* means that it will rotate on its origin */
+}
+
+/* 3D Transform – Rotate */
+.div67 {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255 0 0 / 39%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+  transition: 0.5s;
+  transform: rotateY(91deg);
+}
+.div67:hover {
+  transform: rotateY(
+    0deg
+  ); /*this will do the normal rotate
+  to use the Z well, it should be in rotate3d*/
+  /* you can use from rotateZ 90deg to 0deg to make it appear in a good way
+  it is commenly used 
+  you can make open from any side you want by origin*/
+  /* transform: rotate3d(0.8, 0.5, 1, 60deg);
+  it take x from 0 to 1,y from 0 to 1,z from 0 to 1,angle */
+  transform-origin: right top;
+}
+
+/* 3D Transform – Translate, Perspective, Perspective Origin */
+.div68 {
+  perspective: 300px;
+  perspective-origin: center center;
+}
+.div68 div {
+  margin: 200px auto;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(255 0 0 / 39%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+  transform: translate(100px, 100px);
+  transform: translateX(100px);
+  transform: translateZ(100px); /*it will make it bigeer or smaller*/
+  transform: translate3d(0, 0, 100px);
+}
+
+/* 3D Transform – Backface Visibility And Flip Product */
+.div69 {
+  box-sizing: border-box;
+  margin: 0;
+  margin: 40px auto;
+  width: 200px;
+  perspective: 400px; /*the view you look into*/
+}
+.div69 .box {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  transform-style: preserve-3d; /*to move in the 3d*/
+  transition: transform 1s;
+  /* transform-origin: right center; */
+}
+.div69 .box:hover {
+  /* transform: translateX(-100%) rotateY(-180deg); */
+  transform: rotateY(-180deg);
+  /* do a great rotate */
+}
+.div69 .box .face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 30px;
+  color: white;
+  backface-visibility: hidden;
+}
+.div69 .box .front {
+  background-color: red;
+}
+.div69 .box .back {
+  background-color: green;
+  transform: rotateY(180deg);
+}
+
+/* Animation - KeyFrames, Name, Duration */
+.div70 {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  /* position: absolute; */
+  margin: 10px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  animation-name: change-color;
+  animation-duration: 2s;
+}
+@keyframes change-color {
+  from {
+    background-color: red;
+  }
+  to {
+    background-color: blue;
+  }
+}
+/* Code Two */
+@keyframes change-color {
+  0% {
+    background-color: red;
+  }
+  100% {
+    background-color: blue;
+  }
+}
+/* Code Three */
+@keyframes change-color {
+  0% {
+    background-color: red;
+  }
+  5% {
+    background-color: blue;
+  }
+  80% {
+    background-color: black;
+  }
+  100% {
+    background-color: rgb(249, 249, 249);
+  }
+}
+
+/* Iteration Count, Timing Function, Spinner Loading */
+.div71 {
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border-radius: 50%;
+  margin: 10px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid #e91e63;
+  transition: transform 0.3s;
+  border-left-color: transparent;
+  animation-name: spin;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  /* to prevent the cut and slow that happens after every iteration, use animation-timing-function */
+  animation-timing-function: linear;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Animation - Direction, Fill Mode, Play State, Delay */
+.div72 {
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border-radius: 50%;
+  margin: 10px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid #e91e63;
+  transition: transform 0.3s;
+  border-left-color: transparent;
+  animation-name: spin2;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: reverse; /*normal is the default*/
+  animation-direction: alternate; /*front and back moves*/
+  animation-direction: alternate-reverse;
+  animation-delay: 1s;
+  animation-delay: -2s; /*means move 1s from frist of the animation*/
+  animation-fill-mode: forwards; /*means that it will take the last desgin of the last keyframe*/
+  animation-fill-mode: backwards; /*the oppsite of forwards*/
+  animation-fill-mode: both; /*not really understood will but it compines both*/
+  /* animation-play-state: running; the default */
+
+  /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+}
+.div72:hover {
+  animation-play-state: paused; /* stops the animation */
+}
+@keyframes spin2 {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Up And Down Loading Animation Training */
+.div73 {
+  display: flex;
+  justify-content: center;
+  margin: 50px auto;
+}
+.div73 div {
+  width: 20px;
+  height: 20px;
+  background-color: orchid;
+  border-radius: 50%;
+  margin: 0 5px;
+  animation-name: up-and-down;
+  animation-duration: 0.9s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  /* alternate allows to add make it smooth */
+}
+.div73 .one {
+  animation-delay: 0.3s;
+}
+.div73 {
+  animation-delay: 0.6s;
+}
+@keyframes up-and-down {
+  /* from {
+    opacity: 1; /*if this is the default you don't have to right from 
+  } */
+  to {
+    opacity: 0.2;
+    transform: translateY(-20px);
+  }
+}
+
+/*
+  CSS Selectors
+  - *
+  - Element => [p, div, h2]
+  - Element OtherElement => div p
+  - .class-name
+  - #id-name
+  - .parent .child
+  - .class-one.class-two
+  - .class-name div, .class-name p
+  - Element.class-name => p.class-name class-name for that element only
+  - .parent > .child => Direct Child(no spaces)
+*/
+.div74 {
+  font-size: large;
+}
+
+/*
+  CSS Selectors
+  - Element + Other Element => [div + p] a div under p
+  - Element ~ Other Elements => [p ~ div] any div next under p
+  - [Attribute] any attribute like <div total = ""></div> css => [total]{}
+  - Element[Attribute] for this element only
+  - [Attribute=Value]  the value of attribute
+  - Element[Attribute=Value] => input[type="submit"]
+  - [Attribute~=Value] => Contains A Word like attribute = "this value" works but "thisvalue" not
+  - [Attribute*=Value] => Contains A Atring
+  - [Attribute^=Value] => Start With A String
+*/
+.div75 {
+  font-size: 20px;
+}
+
+/*   CSS Selectors
+  - :first-child
+  - :last-child
+  - :first-of-type
+  - :last-of-type
+  - :only-child, if there only one child
+  - :only-of-type
+  */
+.div76 {
+  font-size: 20px;
+}
+
+/*   CSS Selectors
+  - :not(Selectors)
+  - :nth-child(n) n refers to the number of element, you can put odd and even
+  - :nth-last-child(n) number of element from last
+  - :nth-of-type(n)
+  - :nth-last-of-type(n)
+  */
+.div77 {
+  font-size: 20px;
+}
+
+/*   CSS Selectors
+  - :root
+  - :checked, access the checked element + label changes the label 
+  - :empty,
+  - :disabled
+  - :required
+  - :focus
+  - ::selection
+  - ::placeholder*/
+.div78 {
+  font-size: 20px;
+}
+
+/* Media Queries And Responsive Designs Intro */
+.div79 {
+  display: flex;
+  width: 1200px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 20px auto;
+}
+.div79 > div {
+  background-color: red;
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  width: 290px;
+}
+@media print {
+  /*for the printing  */
+  .div79 > div:first-child {
+    display: none;
+  }
+  /* you can use the usual width that appear with inspect */
+}
+@media (max-width: 999px) {
+  .div79 > div {
+    background-color: #2980b9;
+  }
+}
+@media (min-width: 1000px) and (max-width: 1400px) {
+  .div79 > div {
+    background-color: green;
+  }
+}
+
+/*   Media Queries
+  Responsive Design
+  - Concept Of Width
+  - Mobile 
+  - Small Screens
+  - Medium Screens
+  - Large Screens
+  - Future Updates
+  */
+.div80 {
+  font-weight: bold;
+}
+/* Small Screens (Phones)*/
+@media (min-width: 767px) {
+}
+/* Medium Screens 
+you can add specific width like this
+@media (min-width:768px) and (max-width:991px){}*/
+@media (min-width: 992px) {
+}
+/* Large Screens */
+@media (min-width: 1200px) {
+}
+/* Custom */
+@media (max-width: 1199px) {
+}
+/* you can add in html 
+<link rel="stylesheet" href="css/print.css" media="(min-width: 1000px) and (max-width: 1400px)" /> 
+to sperate the files 
+and you can write the style code in style
+there are many queries for many views
+ */
+
+/* Media Queries And Responsive Designs Practice 
+Best practice is start from moblie screen then to web screen
+meta:vp then tap to add the view port to allow to see in different screens*/
+.div81 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+.div81 > div {
+  padding: 20px;
+  background-color: red;
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  font-weight: bold;
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+@media (min-width: 768px) {
+  .div81 > div {
+    width: calc(50% - 10px);
+  }
+}
+
+/* Medium Screens */
+
+@media (min-width: 992px) {
+  .div81 > div {
+    width: calc(25% - 10px);
+  }
+}
+
+/* Create Your Framework
+create your components */
+.div82 {
+  font-weight: bold;
+}
+
+/*   CSS Global Values
+  - inherit
+  - initial = default value for the borwser
+  - unset =  
+  --- If the attribute Inherit => inherit
+  --- If Not => initial
+  - revert CSS Level [4], returns the 8 px that you removed them, return it back to the user agant
+  - all, effects all the broweser
+  */
+.div83 {
+  color: red;
+  font-size: 40px;
+  font-weight: bold;
+  background-color: #eee;
+  padding: 20px;
+  margin: 5px;
+  border: 2px solid black;
+}
+
+/*  The End And How To Master HTML And CSS 
+CssBattle
+Frontend Mentor*/
+.div84 {
+  font-size: 20px;
+}

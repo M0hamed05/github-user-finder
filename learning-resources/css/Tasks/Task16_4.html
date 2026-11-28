@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task16_4</title>
+    <style>
+      body {
+        margin: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .conatiner {
+        display: flex;
+      }
+      .e {
+        width: 100px;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 20px 50px 20px 50px 20px;
+        justify-content: space-between;
+        margin: 5px;
+      }
+      .e-one {
+        background-color: black;
+      }
+      .e-two {
+        background-color: black;
+        width: 20px;
+      }
+      .e-three {
+        background-color: black;
+      }
+      .e-four {
+        background-color: black;
+        width: 20px;
+      }
+      .e-five {
+        background-color: black;
+      }
+      .e::after {
+        content: "";
+        width: 15px;
+        height: 15px;
+        margin: 2.5px;
+        background-color: orange;
+        position: absolute;
+        transform: translate(80px, 0px);
+        animation: e-square 3s linear 2s 1 normal;
+      }
+      @keyframes e-square {
+        12% {
+          transform: translate(0px, 0px);
+        }
+        24% {
+          transform: translate(0px, 70px);
+        }
+        36% {
+          transform: translate(80px, 70px);
+        }
+        48% {
+          transform: translate(0px, 70px);
+        }
+        60% {
+          transform: translate(0px, 140px);
+        }
+        72% {
+          transform: translate(80px, 140px);
+        }
+        84% {
+          transform: translate(0, 140px);
+        }
+        92% {
+          transform: translate(0, 0);
+        }
+        100% {
+          transform: translate(70, 0);
+        }
+      }
+      .l {
+        width: 100px;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 20px 50px 20px 50px 20px;
+        justify-content: space-between;
+        margin: 5px;
+        position: relative;
+      }
+      .l-one {
+        background-color: black;
+        grid-row: 1/5;
+        width: 20px;
+      }
+      .l-two {
+        background-color: black;
+      }
+      .l::after {
+        content: "";
+        width: 15px;
+        height: 15px;
+        margin: 2.5px;
+        background-color: orange;
+        position: absolute;
+        /* transform translate is better */
+        transform: translate(80px, 140px);
+        animation: l-square 2s linear 0s 1 normal;
+      }
+      @keyframes l-square {
+        33% {
+          transform: translate(0px, 140px);
+          opacity: 1;
+        }
+        66.5% {
+          transform: translate(0px, 0px);
+          opacity: 1;
+        }
+        100% {
+          transform: translate(0px, 0px);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="conatiner">
+      <div class="e">
+        <div class="e-one"></div>
+        <div class="e-two"></div>
+        <div class="e-three"></div>
+        <div class="e-four"></div>
+        <div class="e-five"></div>
+      </div>
+      <div class="l">
+        <div class="l-one"></div>
+        <div class="l-two"></div>
+      </div>
+    </div>
+  </body>
+</html>

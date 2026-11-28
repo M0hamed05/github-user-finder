@@ -1,0 +1,13 @@
+1- install Node.js and check if it exists by (node -v) in terminal
+2- install typescript by (npm i -g typescript)
+    g to be installed global and work accross all projects and (tsc -v) to check if exists
+3- create ts file
+4- create js file by (tsc index.ts)
+
+
+Create Configuration and Watch files
+(tsc -h) to give all tsc commands
+
+(tsc -w index.ts) to all watch that does the tsc index.ts auto
+
+(tsc -init) to add config file

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task16_1</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      div {
+        width: 50px;
+        height: 50px;
+        margin: auto;
+        border-radius: 50%;
+        border: 5px solid palevioletred;
+        background-color: transparent;
+        border-left-color: transparent;
+        position: relative;
+        animation: spin 1s linear 0s infinite normal;
+      }
+      div:hover {
+        animation-play-state: paused;
+      }
+      div::before {
+        content: "";
+        width: 70px;
+        height: 70px;
+        margin: 20% auto;
+        border-radius: 50%;
+        border: 5px solid dodgerblue;
+        background-color: transparent;
+        border-right-color: transparent;
+        position: absolute;
+        top: -25px;
+        right: -15px;
+      }
+      div::after {
+        content: "";
+        width: 85px;
+        height: 85px;
+        margin: 20% auto;
+        border-radius: 50%;
+        border: 5px solid goldenrod;
+        background-color: transparent;
+        border-bottom-color: transparent;
+        position: absolute;
+        top: -32.5px;
+        right: -22.5px;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div></div>
+  </body>
+</html>

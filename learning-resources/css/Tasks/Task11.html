@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task11</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+      }
+      .task-1 {
+        width: 100px;
+        height: 100px;
+        margin: 10px auto;
+        background-color: #eee;
+        display: flex;
+        font-weight: bold;
+        color: orange;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+        border-radius: 50%;
+        box-shadow:
+          10px 0px orange,
+          -10px 0px skyblue;
+      }
+      .parent {
+        width: 600px;
+        height: 300px;
+        margin: 10px auto;
+        background-color: #eee;
+        display: flex;
+        flex-wrap: wrap;
+        align-content: space-between;
+        /* you should use algin-content not space-content
+          because algin-content is horizontal and space-content is vertical */
+      }
+      .parent div {
+        width: calc(84% / 3);
+        margin: 1%;
+        height: fit-content;
+        background-color: red;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      }
+
+      .parent2 {
+        width: 600px;
+        height: 300px;
+        margin: 20px auto;
+        background-color: #eee;
+        padding: 10px;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-content: space-between;
+      }
+
+      .parent2 div {
+        background-color: #607d8b;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        width: 32%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+
+      .parent2 .six {
+        height: 50%;
+        order: 1;
+      }
+
+      .parent2 .five {
+        height: 50%;
+        order: 2;
+      }
+
+      .parent2 .three {
+        height: 22%;
+        order: 3;
+      }
+
+      .parent2 .two {
+        height: 50%;
+        order: 4;
+      }
+
+      .parent2 .four {
+        height: 50%;
+        order: 5;
+      }
+
+      .parent2 .one {
+        height: 22%;
+        order: 6;
+      }
+      .parent3 {
+        width: 600px;
+        height: 300px;
+        margin: 20px auto;
+        background-color: #eee;
+        padding: 10px;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+      .parent3 div {
+        background-color: lightseagreen;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        padding: 10px;
+        height: calc(100% / 3);
+        width: fit-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        align-self: flex-end;
+      }
+      .parent3 .two {
+        width: 50%;
+        align-self: flex-start;
+      }
+      .parent4 {
+        width: 600px;
+        height: 300px;
+        margin: 20px auto;
+        background-color: #eee;
+        padding: 10px;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+      }
+      .parent4 div {
+        background-color: lightseagreen;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        padding: 10px;
+        height: calc(100% / 2);
+        width: calc(100% / 5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        align-self: flex-end;
+      }
+      .parent4 .one {
+        background-color: orange;
+        margin-right: 6%;
+      }
+      .parent4 .two {
+        background-color: green;
+        order: 4;
+        align-self: flex-start;
+      }
+      .parent4 .three {
+        background-color: brown;
+        order: 3;
+      }
+      .parent4 .four {
+        background-color: rebeccapurple;
+        order: 2;
+        align-self: flex-start;
+      }
+      :root {
+        --mainPadding: 15px;
+        --mainColor: #c4c3c3;
+        --mainSmallMargin: 5px;
+      }
+      .page {
+        width: 800px;
+        height: 500px;
+        margin: 20px auto;
+        background-color: #eee;
+        padding: 10px;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        /* align-items: center; */
+        /* should be added to prevent the usual stretch  or make ul margin:0px
+          also the is a difference in tall becuace of div and ul
+          ul usually has 16px margin*/
+          margin-bottom: var(--mainSmallMargin);
+      }
+
+      .logo {
+        background-color: var(--mainColor);
+        padding: calc(var(--mainPadding) + 5px);
+      }
+      .page .header .links {
+        background-color: var(--mainColor);
+        padding: var(--mainPadding);
+        width: 100%;
+        margin-left: var(--mainSmallMargin);
+        display: flex;
+        /* align-content: flex-end; changes for the lines, didn't work with nowrap */
+        justify-content: end;
+      }
+      .page .header ul {
+        margin: 0px;
+      }
+      .page .header .links li {
+        list-style: none;
+        padding: 5px;
+        align-content: flex-end;
+      }
+      .page .main-area {
+        display: flex;
+        margin-bottom: var(--mainSmallMargin);
+        flex-grow: 1;
+      }
+      .page .content {
+        background-color: var(--mainColor);
+        padding: var(--mainPadding);
+        width: 70%;
+        margin-right: var(--mainSmallMargin);
+      }
+      .page .sidebar {
+        background-color: var(--mainColor);
+        padding: var(--mainPadding);
+        width: 30%;
+      }
+      .page .footer{
+        background-color: var(--mainColor);
+        display: flex;
+        justify-content: space-between;
+        padding: var(--mainPadding)
+      }
+    </style>
+  </head>
+  <body>
+    <div class="task-1">Elzero</div>
+    <br />
+    <hr />
+    <div class="parent">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+      <div>4</div>
+      <div>5</div>
+      <div>6</div>
+    </div>
+    <br />
+    <hr />
+    <div class="parent2">
+      <div class="one">1</div>
+      <div class="two">2</div>
+      <div class="three">3</div>
+      <div class="four">4</div>
+      <div class="five">5</div>
+      <div class="six">6</div>
+    </div>
+    <br />
+    <hr />
+    <div class="parent3">
+      <div class="one">1</div>
+      <div class="two">2</div>
+      <div class="three">3</div>
+    </div>
+    <div class="parent4">
+      <div class="one">1</div>
+      <div class="two">2</div>
+      <div class="three">3</div>
+      <div class="four">4</div>
+    </div>
+    <br />
+    <hr />
+    <div class="page">
+      <div class="header">
+        <div class="logo">Logo</div>
+        <ul class="links" reversed>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+      <div class="main-area">
+        <div class="content">Content</div>
+        <div class="sidebar">Sidebar</div>
+      </div>
+      <div class="footer">
+        <div class="copyright">Copyright 2021</div>
+        <div class="design">Designed By Elzero</div>
+      </div>
+    </div>
+  </body>
+</html>

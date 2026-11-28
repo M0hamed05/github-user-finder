@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task9</title>
+    <style>
+      .div1-container {
+        margin: 10px auto;
+        text-align: center;
+      }
+      .div1 {
+        width: 100px;
+        height: 100px;
+        border: 2px solid black;
+        border-radius: 50%;
+        background-color: #eee;
+        margin: 20px;
+        display: inline-block;
+        counter-increment: counter;
+        position: relative;
+        -webkit-box-shadow:
+          5px 5px 0 0 blue,
+          -5px -5px 0 0 red;
+        -ms-box-shadow:
+          5px 5px 0 0 blue,
+          -5px -5px 0 0 red;
+        box-shadow:
+          5px 5px 0 0 blue,
+          -5px -5px 0 0 red;
+        /* be carful from the float left not making the div comes under each other */
+      }
+      .div1::before {
+        content: counter(counter);
+        color: white;
+        background-color: black;
+        border-radius: 50%;
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        top: -10px;
+        left: 35px;
+        position: absolute;
+      }
+      .div2 {
+        margin: 20px auto;
+        /* border-top-right-radius: 40%;
+        border-bottom-left-radius: 40%;
+        border-top-left-radius: 5%;
+        border-bottom-right-radius: 5%; */
+        /* top-left top-right bottom-right bottom-left */
+        border-radius: 5% 40% 5% 40%;
+        width: 100px;
+        height: 100px;
+        background-color: #eee;
+        box-shadow: 0px 0px 10px inset;
+      }
+      .div3-container {
+        width: 550px;
+        margin: 10px auto;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .div3-container .cards-container {
+        margin: 10px auto;
+        height: 230px;
+        width: 82%;
+        position: relative;
+      }
+      .div3-container .card-1,
+      .div3-container .card-2 {
+        background-color: #eee;
+        border-radius: 1%;
+        width: 40%;
+        float: left;
+        margin: 10px;
+        height: 230px;
+      }
+      .div3-container .card-1 .title,
+      .div3-container .card-2 .title {
+        color: white;
+        font-weight: bold;
+        margin: 20px;
+        padding: 15px;
+        border-radius: 10px;
+        /* use px if the element is not a square because % makes mistakes in ui 
+        becuase of the different width and height */
+        background-color: blue;
+      }
+      .div3-container .card-1 .price,
+      .div3-container .card-2 .price {
+        padding: 20px;
+        margin: 20px;
+        border-radius: 50%;
+        width: 100px;
+        height: 50px;
+        background-color: #d7d7d7;
+        margin: auto;
+        font-size: 20px;
+        text-align: center;
+        padding-top: 23%;
+      }
+      .div3-container .mid-line {
+        width: 2px;
+        background-color: blue;
+        height: 100%;
+        margin: 10px;
+        float: left;
+        border: 1px solid black;
+      }
+      .div3-container .mid-line::before {
+        content: "or";
+        color: white;
+        background-color: blue;
+        padding: 6px 8px;
+        border-radius: 50%;
+        top: 110px;
+        left: 197px;
+        position: absolute;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="div1-container">
+      <div class="div1"></div>
+      <div class="div1"></div>
+      <div class="div1"></div>
+    </div>
+    <br />
+    <hr />
+    <div class="div2"></div>
+    <hr />
+    <br />
+    <div class="div3-container">
+      <div class="cards-container">
+        <div class="card-1">
+          <div class="title">Basic</div>
+          <div class="price">Free</div>
+        </div>
+        <div class="mid-line"></div>
+        <div class="card-2">
+          <div class="title">Basic</div>
+          <div class="price">$30</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

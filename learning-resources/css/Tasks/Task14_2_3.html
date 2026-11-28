@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task14_2_3</title>
+    <style>
+      body {
+        margin: 0px;
+      }
+      div {
+        background-color: #eee;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        font-weight: bold;
+        font-size: 20px;
+
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        /* to make ir in the center */
+      }
+      div::before {
+        content: "";
+        /* content should be addded for the box to appear */
+        background-color: transparent;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        top: -1;
+        left: -1;
+        position: absolute;
+        z-index: -1;
+        border: 10px solid palevioletred;
+        border-left: 10px solid transparent;
+        transition: 0.5s;
+      }
+      /* div:hover + div::before,
+      div::after {
+        transform: rotate(360deg);
+      } this won't work*/
+      div:hover:before,
+      div:hover:after {
+        transform: rotate(360deg);
+      }
+      div::after {
+        content: "";
+        /* content should be addded for the box to appear */
+        background-color: transparent;
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        top: -1;
+        left: -1;
+        position: absolute;
+        z-index: -1;
+        border: 10px solid dodgerblue;
+        border-right: 10px solid transparent;
+        /* transition-delay: 0.5s; can't be written and then transition in the second line blocks this */
+        transition: 0.5s 0.5s;
+      }
+    </style>
+  </head>
+  <body>
+    <div>Elzero</div>
+  </body>
+</html>
